@@ -52,6 +52,11 @@ import RtoAgentCrmSoftware from './pages/RtoAgentCrmSoftware'
 import RtoAgentLeadManagementSoftware from './pages/RtoAgentLeadManagementSoftware'
 import Blog from './pages/Blog'
 import BlogPost from './pages/BlogPost'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import TermsAndConditions from './pages/TermsAndConditions'
+import RefundPolicy from './pages/RefundCancellation'
+import ApiTermsOfUse from './pages/ApiTermsOfUse'
+import Disclaimer from './pages/Disclaimer'
 
 // Shared by the browser (App.jsx, BrowserRouter) and the build-time prerender (prerender.jsx, StaticRouter)
 export default function AppRoutes() {
@@ -111,6 +116,11 @@ export default function AppRoutes() {
         <Route path="sitemap" element={<Sitemap />} />
         <Route path="blog" element={<Blog />} />
         <Route path="blog/:slug" element={<BlogPost />} />
+        <Route path="privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="terms-and-conditions" element={<TermsAndConditions />} />
+        <Route path="refund-cancellation-policy" element={<RefundPolicy />} />
+        <Route path="api-terms-of-use" element={<ApiTermsOfUse />} />
+        <Route path="disclaimer" element={<Disclaimer />} />
       </Route>
     </Routes>
   )

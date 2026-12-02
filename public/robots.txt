@@ -1,5 +1,17 @@
-# https://rtosarthi.com/robots.txt
 User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /login
+Disallow: /dashboard/
+Disallow: /*?utm_
+Disallow: /*?fbclid=
+Disallow: /*?gclid=
+Disallow: /*?ref=
+
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://rtosarthi.com/sitemap.xml
