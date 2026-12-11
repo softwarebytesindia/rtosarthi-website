@@ -9,6 +9,7 @@ import PucAgent from './pages/PucAgent'
 import RtoManagementSoftware from './pages/RtoManagementSoftware'
 import VehicleInformationSoftware from './pages/VehicleInformationSoftware'
 import VehicleDetailsSoftware from './pages/VehicleDetailsSoftware'
+import VehicleNumberToMobileSoftware from './pages/VehicleNumberToMobileSoftware'
 import VehicleInformationApi from './pages/VehicleInformationApi'
 import VahanApi from './pages/VahanApi'
 import ParivahanApi from './pages/ParivahanApi'
@@ -71,6 +72,7 @@ export default function AppRoutes() {
         <Route path="rto-management-software" element={<RtoManagementSoftware />} />
         <Route path="vehicle-information-software" element={<VehicleInformationSoftware />} />
         <Route path="vehicle-details-software" element={<VehicleDetailsSoftware />} />
+        <Route path="vehicle-number-to-mobile-number-software" element={<VehicleNumberToMobileSoftware />} />
         <Route path="vehicle-information-api" element={<VehicleInformationApi />} />
         <Route path="vahan-api" element={<VahanApi />} />
         <Route path="parivahan-api" element={<ParivahanApi />} />

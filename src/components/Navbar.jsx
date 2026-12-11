@@ -26,6 +26,7 @@ const megaMenu = [
     items: [
       { label: 'Vehicle Information Software', to: '/vehicle-information-software' },
       { label: 'Vehicle Details Software', to: '/vehicle-details-software' },
+      { label: 'Vehicle Number to Mobile Number Software', to: '/vehicle-number-to-mobile-number-software' },
       { label: 'RC Download Software', to: '/rc-download-software' },
       { label: 'RC Verification Software', to: '/rc-verification-software' },
       { label: 'Vehicle Document Expiry Reminder Software', to: '/vehicle-document-expiry-reminder-software' },

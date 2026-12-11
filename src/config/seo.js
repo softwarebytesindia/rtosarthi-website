@@ -93,6 +93,13 @@ export const PAGE_SEO = {
     path: '/vehicle-details-software',
     keywords: 'vehicle details software, vehicle details software for RTO agents, vehicle details software India, vehicle details by number software, vehicle number details software, vehicle details check software, vehicle details app, vehicle details software for insurance agents, vehicle details software for dealers, vehicle details software for PUC centre, vehicle search history software, vehicle number search with reminder, Form 23 print software, temporary RC print software, vehicle particulars download software, vehicle details software free trial, best vehicle details software, RTO Sarthi vehicle details software',
   },
+  '/vehicle-number-to-mobile-number-software': {
+    title: `Vehicle Number to Owner Mobile Number Software for RTO Agents | RTO Sarthi`,
+    description:
+      'Vehicle number to owner mobile number software: search a vehicle number to open your client with their mobile number, all vehicles & expiry dates. Call, WhatsApp & automatic reminders. Free trial.',
+    path: '/vehicle-number-to-mobile-number-software',
+    keywords: 'vehicle number to mobile number software, vehicle number to owner mobile number, vehicle owner mobile number by vehicle number, find owner mobile number by vehicle number software, vehicle number to phone number software, vehicle owner contact software, search client by vehicle number, vehicle number search with mobile number, RTO agent client mobile number software, insurance agent vehicle owner contact, vehicle number register software, RTO Sarthi',
+  },
   '/vehicle-information-api': {
     title: `Vehicle Information API India - RC Details from ₹1.5 per Search | RTO Sarthi`,
     description:
