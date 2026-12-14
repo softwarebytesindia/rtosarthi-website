@@ -7,6 +7,7 @@ import { lookupApiFaqs, LOOKUP_API_PATH } from '../data/lookupApi'
 import { insuranceApiFaqs, INSURANCE_API_PATH } from '../data/insuranceApi'
 import { rcVerificationApiFaqs, RC_VERIFICATION_API_PATH } from '../data/rcVerificationApi'
 import { dlVerificationApiFaqs, DL_VERIFICATION_API_PATH } from '../data/dlVerificationApi'
+import { rcToMobileApiFaqs, RC_TO_MOBILE_API_PATH } from '../data/rcToMobileApi'
 import { vehicleVerificationApiFaqs, VEHICLE_VERIFICATION_API_PATH } from '../data/vehicleVerificationApi'
 import { rcToChassisApiFaqs, RC_TO_CHASSIS_API_PATH } from '../data/rcToChassisApi'
 import { rcToRegistrationDateApiFaqs, RC_TO_REGISTRATION_DATE_API_PATH } from '../data/rcToRegistrationDateApi'
@@ -24,6 +25,7 @@ import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInfo
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
 import { homeFaqs } from '../data/home'
 import { rcDownloadFaqs, RC_DOWNLOAD_PATH } from '../data/rcDownload'
+import { dlDownloadFaqs, DL_DOWNLOAD_PATH } from '../data/dlDownload'
 import { freeDownloadFaqs, FREE_DOWNLOAD_PATH } from '../data/freeDownload'
 import { drivingSchoolFaqs, DRIVING_SCHOOL_PATH } from '../data/drivingSchool'
 import { documentExpiryFaqs, DOCUMENT_EXPIRY_PATH } from '../data/documentExpiry'
@@ -219,6 +221,20 @@ const PRODUCT_PAGES = {
       'Usage and remaining searches in every response',
     ],
   },
+  [RC_TO_MOBILE_API_PATH]: {
+    name: 'RC to Mobile Number API',
+    faqs: rcToMobileApiFaqs,
+    alternateName: ['RC Owner Details API', 'Vehicle Owner Details API', 'Vehicle Number to Mobile Number API'],
+    category: 'DeveloperApplication',
+    offer: null,
+    features: [
+      'Owner name and registered mobile number by vehicle number as JSON',
+      'Registration status, RTO, maker and model',
+      'Chassis and engine number, registration date',
+      'Vehicles from all states of India',
+      'Only for GST-registered businesses after KYC',
+    ],
+  },
   [DL_VERIFICATION_API_PATH]: {
     name: 'DL Verification API',
     faqs: dlVerificationApiFaqs,
@@ -401,6 +417,7 @@ const PRODUCT_PAGES = {
     ],
   },
   [RC_DOWNLOAD_PATH]: { name: 'RC Download Software', faqs: rcDownloadFaqs },
+  [DL_DOWNLOAD_PATH]: { name: 'Driving Licence Download Software', faqs: dlDownloadFaqs },
   [FREE_DOWNLOAD_PATH]: { name: 'RTO Agent Software Free Download', faqs: freeDownloadFaqs },
   [RTO_AGENT_APP_PATH]: {
     name: 'RTO Agent App',

@@ -170,6 +170,13 @@ export const PAGE_SEO = {
     path: '/vehicle-rc-verification-api',
     keywords: 'vehicle RC verification API, RC verification API, RC verification API India, vehicle RC verification, RC check API, verify RC by vehicle number API, RC details verification API, RC owner verification API, chassis number verification API, engine number verification API, RC status check API, RC verification API for loan, RC verification API for insurance, RC verification API for used cars, bulk RC verification API, RC verification API price, RC verification API provider, RTO Sarthi RC verification API',
   },
+  '/rc-to-mobile-number-api': {
+    title: `RC to Mobile Number API - Vehicle Owner Details for Businesses | RTO Sarthi`,
+    description:
+      'RC to mobile number API for India: get owner name, registered mobile number, status, model, chassis & engine of a vehicle number as JSON. Only for GST-registered businesses after KYC.',
+    path: '/rc-to-mobile-number-api',
+    keywords: 'RC to mobile number API, vehicle number to mobile number API, RC owner details API, vehicle owner details API, vehicle owner mobile number API, RC owner mobile number API, owner details by vehicle number API, vehicle owner verification API, RC to owner name API, vehicle ownership verification API, RC owner details API India, vehicle owner contact API for NBFC, vehicle owner details API for insurance, RC to mobile number API for business, RC to mobile number API provider, RTO Sarthi RC to mobile number API',
+  },
   '/dl-verification-api': {
     title: `DL Verification API - Verify Driving Licence by DL Number | RTO Sarthi`,
     description:
@@ -253,6 +260,13 @@ export const PAGE_SEO = {
       'Vehicle lookup API for India: look up any registration number for status, RTO, owner, model, chassis, engine, insurance, PUC, fitness, financer, blacklist & NOC. From ₹1.5.',
     path: '/vehicle-lookup-api',
     keywords: 'vehicle lookup API, vehicle lookup API India, vehicle registration lookup API, registration number lookup API, vehicle number lookup API, number plate lookup API, licence plate lookup API India, car lookup API, chassis number verification API, vehicle hypothecation check API, bulk vehicle lookup API, RC lookup API, vehicle lookup API price, RTO Sarthi vehicle lookup API',
+  },
+  '/driving-licence-download-software': {
+    title: `Driving Licence Download Software - Download DL by DL Number | RTO Sarthi`,
+    description:
+      'Driving licence download software for RTO agents: enter DL number & date of birth and download licence details as PDF - name, status, validity, vehicle classes (COV), RTO & photo.',
+    path: '/driving-licence-download-software',
+    keywords: 'driving licence download software, driving license download software, DL download software, download driving licence by DL number, DL download, driving licence download, driving licence PDF download, DL details download, driving licence details by DL number, DL status check, driving licence validity check, DL download for RTO agents, driving licence software for RTO agents, duplicate DL details, DL download app, RTO Sarthi DL download',
   },
   '/rc-download-software': {
     title: `RC Download Software for RTO Agents - Download RC at ₹1.5 | RTO Sarthi`,

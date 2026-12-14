@@ -17,6 +17,7 @@ import VehicleLookupApi from './pages/VehicleLookupApi'
 import VehicleInsuranceApi from './pages/VehicleInsuranceApi'
 import VehicleRcVerificationApi from './pages/VehicleRcVerificationApi'
 import DlVerificationApi from './pages/DlVerificationApi'
+import RcToMobileNumberApi from './pages/RcToMobileNumberApi'
 import VehicleVerificationApi from './pages/VehicleVerificationApi'
 import RcToChassisApi from './pages/RcToChassisApi'
 import RcToRegistrationDateApi from './pages/RcToRegistrationDateApi'
@@ -33,6 +34,7 @@ import CarInformationApi from './pages/CarInformationApi'
 import MotorcycleApi from './pages/MotorcycleApi'
 import VehicleMakeModelApi from './pages/VehicleMakeModelApi'
 import RcDownloadSoftware from './pages/RcDownloadSoftware'
+import DrivingLicenceDownloadSoftware from './pages/DrivingLicenceDownloadSoftware'
 import RtoAgentSoftwareFreeDownload from './pages/RtoAgentSoftwareFreeDownload'
 import RtoAgentApp from './pages/RtoAgentApp'
 import RtoOfflineSoftware from './pages/RtoOfflineSoftware'
@@ -81,6 +83,7 @@ export default function AppRoutes() {
         <Route path="vehicle-insurance-api" element={<VehicleInsuranceApi />} />
         <Route path="vehicle-rc-verification-api" element={<VehicleRcVerificationApi />} />
         <Route path="dl-verification-api" element={<DlVerificationApi />} />
+        <Route path="rc-to-mobile-number-api" element={<RcToMobileNumberApi />} />
         <Route path="vehicle-verification-api" element={<VehicleVerificationApi />} />
         <Route path="rc-to-chassis-number-api" element={<RcToChassisApi />} />
         <Route path="rc-to-registration-date-api" element={<RcToRegistrationDateApi />} />
@@ -98,6 +101,7 @@ export default function AppRoutes() {
         <Route path="motorcycle-api-india" element={<MotorcycleApi />} />
         <Route path="vehicle-make-and-model-api" element={<VehicleMakeModelApi />} />
         <Route path="rc-download-software" element={<RcDownloadSoftware />} />
+        <Route path="driving-licence-download-software" element={<DrivingLicenceDownloadSoftware />} />
         <Route path="rto-agent-software-free-download" element={<RtoAgentSoftwareFreeDownload />} />
         <Route path="rto-agent-app" element={<RtoAgentApp />} />
         <Route path="rto-offline-software" element={<RtoOfflineSoftware />} />
