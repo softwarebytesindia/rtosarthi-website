@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import ProductLanding from '../components/ProductLanding'
 import { IconShield, IconCheck, IconWallet, IconCar, IconCode, IconMapPin, IconDocument, IconSearch } from '../components/Icons'
-import { chassisToVehicleApiFaqs } from '../data/chassisToVehicleApi'
+import { chassisToVehicleApiFaqs, CHASSIS_TO_VEHICLE_API_PATH } from '../data/chassisToVehicleApi'
+import { getWhatsappUrlForPath } from '../data/contact'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>
 const linkClass = 'font-semibold text-brand-800 hover:underline'
@@ -36,7 +37,7 @@ export default function ChassisNumberToVehicleApi() {
         intro: 'The RTO Sarthi chassis number to vehicle API takes a vehicle’s chassis number (VIN) and returns the registration number it is registered under, as JSON, with maker, model, engine number, vehicle class, fuel, registration date, registering RTO and status. For vehicles from every state of India.',
       }}
       buttons={[
-        { label: 'Get API Key', href: '/contact' },
+        { label: 'Get API Key', href: getWhatsappUrlForPath(CHASSIS_TO_VEHICLE_API_PATH), target: '_blank', rel: 'noopener noreferrer' },
         { label: 'Talk to Us', href: '/contact' },
       ]}
       overview={{

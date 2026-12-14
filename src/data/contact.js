@@ -6,8 +6,13 @@ export const EMAIL = 'rtosarthi@gmail.com'
 
 const DEFAULT_WHATSAPP_MESSAGE = 'Hello RTO Sarthi, I would like to know more about your software.'
 
-export function getWhatsappUrl(message = DEFAULT_WHATSAPP_MESSAGE) {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+export function getWhatsappUrl(message = DEFAULT_WHATSAPP_MESSAGE, number = WHATSAPP_NUMBER) {
+  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`
+}
+
+/** Pages whose WhatsApp leads go to a different number than WHATSAPP_NUMBER, keyed by route path. */
+export const WHATSAPP_PAGE_NUMBERS = {
+  '/chassis-number-to-vehicle-api': '917747052331',
 }
 
 export const whatsappUrl = getWhatsappUrl()
@@ -84,7 +89,10 @@ export const WHATSAPP_PAGE_MESSAGES = {
 /** WhatsApp link with a message matching the page the visitor is on (falls back to the generic message). */
 export function getWhatsappUrlForPath(pathname = '/') {
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
-  return getWhatsappUrl(WHATSAPP_PAGE_MESSAGES[path] || DEFAULT_WHATSAPP_MESSAGE)
+  return getWhatsappUrl(
+    WHATSAPP_PAGE_MESSAGES[path] || DEFAULT_WHATSAPP_MESSAGE,
+    WHATSAPP_PAGE_NUMBERS[path] || WHATSAPP_NUMBER,
+  )
 }
 
 export const SOCIAL_LINKS = {

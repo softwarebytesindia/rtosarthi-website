@@ -239,7 +239,7 @@ export default function ProductLanding({
     <>
       <PageHero title={hero.title}>
         {buttons.map((b, i) => (
-          <Button key={b.label} href={b.href} variant={i === 0 ? 'primary' : 'ghost'} size="lg">
+          <Button key={b.label} href={b.href} target={b.target} rel={b.rel} variant={i === 0 ? 'primary' : 'ghost'} size="lg">
             {b.label}
           </Button>
         ))}
@@ -262,7 +262,7 @@ export default function ProductLanding({
               <p className="mx-auto mb-6 max-w-xl text-base text-white/90 sm:text-lg">{cta.text}</p>
               <div className="flex flex-wrap justify-center gap-2">
                 {buttons.map((b, i) => (
-                  <Button key={b.label} href={b.href} variant={i === 0 ? 'secondary' : 'ghost'} size="lg">
+                  <Button key={b.label} href={b.href} target={b.target} rel={b.rel} variant={i === 0 ? 'secondary' : 'ghost'} size="lg">
                     {b.label}
                   </Button>
                 ))}
