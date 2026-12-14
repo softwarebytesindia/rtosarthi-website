@@ -50,6 +50,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/vehicle-information-software': apiMsg('Vehicle Information Software'),
   '/vehicle-details-software': apiMsg('Vehicle Details Software'),
   '/rc-verification-software': apiMsg('RC Verification Software'),
+  '/driving-licence-verification-software': apiMsg('Driving Licence Verification Software'),
   '/rc-download-software': apiMsg('RC Download Software'),
   '/driving-licence-download-software': apiMsg('Driving Licence Download Software'),
   '/puc-agent-software': apiMsg('PUC Agent Software'),

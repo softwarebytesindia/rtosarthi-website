@@ -317,6 +317,13 @@ export const PAGE_SEO = {
     path: '/vehicle-document-expiry-reminder-software',
     keywords: 'vehicle document expiry reminder software, vehicle expiry reminder software, vehicle document expiry reminder, road tax expiry reminder, fitness expiry reminder, permit expiry reminder, PUC expiry reminder, insurance expiry reminder, vehicle renewal reminder software, WhatsApp vehicle expiry reminder, fleet document expiry reminder, transporter document management software, vehicle document management software, expiry reminder software for RTO agents, RTO Sarthi',
   },
+  '/driving-licence-verification-software': {
+    title: `Driving Licence Verification Software - Verify Driver's License by DL No. | RTO Sarthi`,
+    description:
+      "Driving licence verification software: verify any driver's license by DL number & DOB - name, photo, status, validity, vehicle classes (COV) & RTO. Catch fake or expired DLs. All states.",
+    path: '/driving-licence-verification-software',
+    keywords: "driving licence verification software, driving license verification software, drivers license verification software, driver's license verification software, DL verification software, driver verification software, verify driving licence by DL number, driving licence verification online, driving license check, DL check by DL number, driving licence status check, DL validity check, fake driving licence check, driver background verification software, driving licence verification for fleet, driving licence verification for cab, driving licence verification for rental, DL verification for RTO agents, RTO Sarthi DL verification",
+  },
   '/rc-verification-software': {
     title: `RC Verification Software at ₹1.5 - Bulk RC Verification for RTO Agents | RTO Sarthi`,
     description:

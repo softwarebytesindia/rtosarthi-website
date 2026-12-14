@@ -44,6 +44,7 @@ import DrivingSchoolSoftware from './pages/DrivingSchoolSoftware'
 import DocumentExpiryReminderSoftware from './pages/DocumentExpiryReminderSoftware'
 import ExpiryReminderSoftware from './pages/ExpiryReminderSoftware'
 import RcVerificationSoftware from './pages/RcVerificationSoftware'
+import DrivingLicenceVerificationSoftware from './pages/DrivingLicenceVerificationSoftware'
 import NationalPermitSoftware from './pages/NationalPermitSoftware'
 import DrivingLicenceSoftware from './pages/DrivingLicenceSoftware'
 import LearningLicenceSoftware from './pages/LearningLicenceSoftware'
@@ -111,6 +112,7 @@ export default function AppRoutes() {
         <Route path="document-expiry-reminder-software" element={<DocumentExpiryReminderSoftware />} />
         <Route path="vehicle-document-expiry-reminder-software" element={<ExpiryReminderSoftware />} />
         <Route path="rc-verification-software" element={<RcVerificationSoftware />} />
+        <Route path="driving-licence-verification-software" element={<DrivingLicenceVerificationSoftware />} />
         <Route path="national-permit-renewal-reminder-software" element={<NationalPermitSoftware />} />
         <Route path="driving-licence-software" element={<DrivingLicenceSoftware />} />
         <Route path="learning-licence-software" element={<LearningLicenceSoftware />} />

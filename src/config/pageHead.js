@@ -31,6 +31,7 @@ import { drivingSchoolFaqs, DRIVING_SCHOOL_PATH } from '../data/drivingSchool'
 import { documentExpiryFaqs, DOCUMENT_EXPIRY_PATH } from '../data/documentExpiry'
 import { expiryReminderFaqs, EXPIRY_REMINDER_PATH } from '../data/expiryReminder'
 import { rcVerificationFaqs, RC_VERIFICATION_PATH } from '../data/rcVerification'
+import { dlVerificationFaqs, DL_VERIFICATION_PATH } from '../data/dlVerification'
 import { vehicleDetailsSoftwareFaqs, VEHICLE_DETAILS_SOFTWARE_PATH } from '../data/vehicleDetailsSoftware'
 import { vehicleNumberToMobileFaqs, VEHICLE_NUMBER_TO_MOBILE_PATH } from '../data/vehicleNumberToMobile'
 import { nationalPermitFaqs, NATIONAL_PERMIT_PATH } from '../data/nationalPermit'
@@ -485,6 +486,7 @@ const PRODUCT_PAGES = {
   [DOCUMENT_EXPIRY_PATH]: { name: 'Document Expiry Reminder Software', faqs: documentExpiryFaqs },
   [EXPIRY_REMINDER_PATH]: { name: 'Vehicle Document Expiry Reminder Software', faqs: expiryReminderFaqs },
   [RC_VERIFICATION_PATH]: { name: 'RC Verification Software', faqs: rcVerificationFaqs },
+  [DL_VERIFICATION_PATH]: { name: 'Driving Licence Verification Software', faqs: dlVerificationFaqs },
   [VEHICLE_DETAILS_SOFTWARE_PATH]: { name: 'Vehicle Details Software', faqs: vehicleDetailsSoftwareFaqs },
   [VEHICLE_NUMBER_TO_MOBILE_PATH]: { name: 'Vehicle Number to Owner Mobile Number Software', faqs: vehicleNumberToMobileFaqs },
   [NATIONAL_PERMIT_PATH]: { name: 'National Permit Renewal Reminder Software', faqs: nationalPermitFaqs },

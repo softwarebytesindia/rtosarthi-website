@@ -30,6 +30,7 @@ const megaMenu = [
       { label: 'RC Download Software', to: '/rc-download-software' },
       { label: 'Driving Licence Download Software', to: '/driving-licence-download-software' },
       { label: 'RC Verification Software', to: '/rc-verification-software' },
+      { label: 'Driving Licence Verification Software', to: '/driving-licence-verification-software' },
       { label: 'Vehicle Document Expiry Reminder Software', to: '/vehicle-document-expiry-reminder-software' },
       { label: 'Document Expiry Reminder Software', to: '/document-expiry-reminder-software' },
       { label: 'National Permit Renewal Reminder Software', to: '/national-permit-renewal-reminder-software' },
