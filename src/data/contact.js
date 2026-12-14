@@ -47,6 +47,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
 
   // Software
   '/vehicle-number-to-mobile-number-software': apiMsg('Vehicle Number to Mobile Number Software'),
+  '/vehicle-rc-to-mobile-number-software': apiMsg('Vehicle RC to Mobile Number Software'),
   '/vehicle-information-software': apiMsg('Vehicle Information Software'),
   '/vehicle-details-software': apiMsg('Vehicle Details Software'),
   '/rc-verification-software': apiMsg('RC Verification Software'),

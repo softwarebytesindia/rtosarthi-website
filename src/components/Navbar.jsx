@@ -27,6 +27,7 @@ const megaMenu = [
       { label: 'Vehicle Information Software', to: '/vehicle-information-software' },
       { label: 'Vehicle Details Software', to: '/vehicle-details-software' },
       { label: 'Vehicle Number to Mobile Number Software', to: '/vehicle-number-to-mobile-number-software' },
+      { label: 'Vehicle RC to Mobile Number Software', to: '/vehicle-rc-to-mobile-number-software' },
       { label: 'RC Download Software', to: '/rc-download-software' },
       { label: 'Driving Licence Download Software', to: '/driving-licence-download-software' },
       { label: 'RC Verification Software', to: '/rc-verification-software' },

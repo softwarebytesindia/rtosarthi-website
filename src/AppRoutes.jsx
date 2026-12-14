@@ -10,6 +10,7 @@ import RtoManagementSoftware from './pages/RtoManagementSoftware'
 import VehicleInformationSoftware from './pages/VehicleInformationSoftware'
 import VehicleDetailsSoftware from './pages/VehicleDetailsSoftware'
 import VehicleNumberToMobileSoftware from './pages/VehicleNumberToMobileSoftware'
+import VehicleRcToMobileNumberSoftware from './pages/VehicleRcToMobileNumberSoftware'
 import VehicleInformationApi from './pages/VehicleInformationApi'
 import VahanApi from './pages/VahanApi'
 import ParivahanApi from './pages/ParivahanApi'
@@ -77,6 +78,7 @@ export default function AppRoutes() {
         <Route path="vehicle-information-software" element={<VehicleInformationSoftware />} />
         <Route path="vehicle-details-software" element={<VehicleDetailsSoftware />} />
         <Route path="vehicle-number-to-mobile-number-software" element={<VehicleNumberToMobileSoftware />} />
+        <Route path="vehicle-rc-to-mobile-number-software" element={<VehicleRcToMobileNumberSoftware />} />
         <Route path="vehicle-information-api" element={<VehicleInformationApi />} />
         <Route path="vahan-api" element={<VahanApi />} />
         <Route path="parivahan-api" element={<ParivahanApi />} />

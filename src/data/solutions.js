@@ -27,6 +27,7 @@ export const SOLUTION_GROUPS = [
     items: [
       { to: '/vehicle-information-software', label: 'Vehicle Information Software', desc: 'Vehicle number search: RC & Particular download, tax, e-challan, fitness, PUC & insurance status' },
       { to: '/vehicle-details-software', label: 'Vehicle Details Software', desc: 'Search any vehicle number, download RC & Particulars, print Form 23, save to records with WhatsApp reminders' },
+      { to: '/vehicle-rc-to-mobile-number-software', label: 'Vehicle RC to Mobile Number Software', desc: 'Search a vehicle number to get full RC details with the owner’s registered mobile number, for verified businesses' },
       { to: '/vehicle-number-to-mobile-number-software', label: 'Vehicle Number to Mobile Number Software', desc: 'Search a vehicle number to open your client with their mobile number, vehicles & expiry dates, then call or WhatsApp' },
       { to: '/driving-licence-download-software', label: 'Driving Licence Download Software', desc: 'Download driving licence details by DL number & DOB as PDF: status, validity, COV, RTO & photo' },
       { to: '/rc-download-software', label: 'RC Download Software', desc: 'Download RC of any vehicle at just ₹1.5: smart card style RC PDF for RTO agents' },

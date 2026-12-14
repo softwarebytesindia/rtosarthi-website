@@ -100,6 +100,13 @@ export const PAGE_SEO = {
     path: '/vehicle-number-to-mobile-number-software',
     keywords: 'vehicle number to mobile number software, vehicle number to owner mobile number, vehicle owner mobile number by vehicle number, find owner mobile number by vehicle number software, vehicle number to phone number software, vehicle owner contact software, search client by vehicle number, vehicle number search with mobile number, RTO agent client mobile number software, insurance agent vehicle owner contact, vehicle number register software, RTO Sarthi',
   },
+  '/vehicle-rc-to-mobile-number-software': {
+    title: `Vehicle RC to Mobile Number Software - Owner Mobile with RC Details | RTO Sarthi`,
+    description:
+      'Vehicle RC to mobile number software: enter a vehicle number to get full RC details with the owner’s registered mobile number, save as client & send reminders. For verified businesses after KYC.',
+    path: '/vehicle-rc-to-mobile-number-software',
+    keywords: 'vehicle RC to mobile number software, RC to mobile number software, RC to mobile number, vehicle RC to mobile number, RC owner mobile number software, vehicle owner mobile number with RC details, RC details with mobile number, vehicle number to registered mobile number, RC owner details software, owner mobile number by RC number, RC to mobile number for RTO agents, RC to mobile number for insurance agents, RC to mobile number for dealers, RC to mobile number for financers, vehicle owner contact software, RTO Sarthi RC to mobile number',
+  },
   '/vehicle-information-api': {
     title: `Vehicle Information API India - RC Details from ₹1.5 per Search | RTO Sarthi`,
     description:
