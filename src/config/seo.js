@@ -191,6 +191,13 @@ export const PAGE_SEO = {
     path: '/e-challan-api',
     keywords: 'e-challan API, e challan API, echallan API, e-challan API India, e challan API India, e-challan status API, e-challan status check API, e-challan check by vehicle number API, e-challan details API, e-challan alert API, new challan alert API, camera challan API, online challan check API, e-challan API for fleet, e-challan API for car rental, e-challan API for apps, e-challan JSON API, e-challan API provider, e-challan API price, RTO Sarthi e-challan API',
   },
+  '/vehicle-rc-with-financer-details-api': {
+    title: `Vehicle RC with Financer Details API - Hypothecation Check by Number from ₹1.5 | RTO Sarthi`,
+    description:
+      'Vehicle RC with financer details API: check the bank or NBFC recorded as financer (hypothecation) on any vehicle RC, with owner, model, chassis, engine, blacklist & NOC status as JSON. From ₹1.5.',
+    path: '/vehicle-rc-with-financer-details-api',
+    keywords: 'vehicle RC with financer details API, RC with financer details API, RC financer details API, vehicle financer details API, financer details by vehicle number API, RC hypothecation API, hypothecation check API, vehicle hypothecation details API, RC HP details API, vehicle loan check API, check loan on vehicle by number API, vehicle financer name API, RC bank name API, hypothecation status API, HP termination check API, RC financer check for NBFC, RC financer check for used car dealers, vehicle loan verification API, RC with financer JSON API, RTO Sarthi RC financer API',
+  },
   '/vehicle-insurance-api': {
     title: `Vehicle Insurance API - Check Insurance Status by Vehicle Number | RTO Sarthi`,
     description:

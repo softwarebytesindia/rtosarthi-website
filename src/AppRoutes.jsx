@@ -38,6 +38,7 @@ import CarMakeModelApi from './pages/CarMakeModelApi'
 import CarOwnerDetailsApi from './pages/CarOwnerDetailsApi'
 import ChallanApiIndia from './pages/ChallanApiIndia'
 import EChallanApi from './pages/EChallanApi'
+import VehicleRcFinancerApi from './pages/VehicleRcFinancerApi'
 import RcDownloadSoftware from './pages/RcDownloadSoftware'
 import DrivingLicenceDownloadSoftware from './pages/DrivingLicenceDownloadSoftware'
 import RtoAgentSoftwareFreeDownload from './pages/RtoAgentSoftwareFreeDownload'
@@ -89,6 +90,7 @@ export default function AppRoutes() {
         <Route path="vehicle-lookup-api" element={<VehicleLookupApi />} />
         <Route path="vehicle-insurance-api" element={<VehicleInsuranceApi />} />
         <Route path="vehicle-rc-verification-api" element={<VehicleRcVerificationApi />} />
+        <Route path="vehicle-rc-with-financer-details-api" element={<VehicleRcFinancerApi />} />
         <Route path="dl-verification-api" element={<DlVerificationApi />} />
         <Route path="rc-to-mobile-number-api" element={<RcToMobileNumberApi />} />
         <Route path="vehicle-verification-api" element={<VehicleVerificationApi />} />

@@ -56,6 +56,7 @@ export const SOLUTION_GROUPS = [
       { to: '/rc-to-road-tax-details-api', label: 'RC to Road Tax Details API', desc: 'Road tax paid-up-to date or lifetime tax of any vehicle number as JSON, with fitness, insurance and PUC' },
       { to: '/vehicle-to-hsrp-details-api', label: 'Vehicle to HSRP Details API', desc: 'Front and rear HSRP laser codes of any vehicle number as JSON, with maker, fuel, norms and registration date' },
       { to: '/vehicle-verification-api', label: 'Vehicle Verification API', desc: 'Verify any vehicle before onboarding: registration status, validity dates, financer, blacklist & NOC' },
+      { to: '/vehicle-rc-with-financer-details-api', label: 'Vehicle RC with Financer Details API', desc: 'Financer (hypothecation) on the RC with owner, model, chassis, blacklist and NOC status, by vehicle number' },
       { to: '/vehicle-rc-verification-api', label: 'Vehicle RC Verification API', desc: 'Verify RC by vehicle number: owner, chassis, engine, status, financer, blacklist & NOC as JSON' },
       { to: '/challan-api-india', label: 'Challan API India', desc: 'Pending challan count and amount, with each challan’s number, date, fine, offence, place and status, by vehicle number' },
       { to: '/e-challan-api', label: 'E-Challan API', desc: 'E-challan status of any vehicle number with date, time, fine, offence and place, for new challan alerts' },

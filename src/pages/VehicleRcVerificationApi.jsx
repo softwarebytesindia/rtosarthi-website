@@ -132,6 +132,7 @@ export default function VehicleRcVerificationApi() {
         { to: '/chassis-number-to-vehicle-api', label: 'Chassis number to vehicle API' },
         { to: '/rc-to-chassis-number-api', label: 'RC to chassis number API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
+        { to: '/vehicle-rc-with-financer-details-api', label: 'RC with financer details API' },
         { to: '/vehicle-lookup-api', label: 'Vehicle lookup API' },
         { to: '/vahan-api', label: 'Vahan API' },
         { to: '/rc-verification-software', label: 'RC verification software' },

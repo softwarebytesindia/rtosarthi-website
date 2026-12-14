@@ -25,6 +25,7 @@ import { carMakeModelApiFaqs, CAR_MAKE_MODEL_API_PATH } from '../data/carMakeMod
 import { carOwnerDetailsApiFaqs, CAR_OWNER_DETAILS_API_PATH } from '../data/carOwnerDetailsApi'
 import { challanApiFaqs, CHALLAN_API_PATH } from '../data/challanApi'
 import { eChallanApiFaqs, E_CHALLAN_API_PATH } from '../data/eChallanApi'
+import { rcFinancerApiFaqs, RC_FINANCER_API_PATH } from '../data/rcFinancerApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
 import { homeFaqs } from '../data/home'
@@ -317,6 +318,22 @@ const PRODUCT_PAGES = {
       'Vehicle classes (COV) with issue dates',
       'Issuing RTO',
       'Licences from all states of India',
+    ],
+  },
+  [RC_FINANCER_API_PATH]: {
+    name: 'Vehicle RC with Financer Details API',
+    faqs: rcFinancerApiFaqs,
+    alternateName: ['RC Financer Details API', 'Vehicle Hypothecation Check API'],
+    category: 'DeveloperApplication',
+    offer: { price: '1.5', description: 'Starting price per successful vehicle search' },
+    features: [
+      'Financer (hypothecation) recorded on the RC by vehicle number as JSON',
+      'Blacklist and NOC status',
+      'Registration status, owner name and owner count',
+      'Maker and model, chassis and engine number',
+      'Registration, insurance, PUC, fitness and tax validity',
+      'All vehicle types from all states of India, including BH series',
+      'Pay only for successful searches',
     ],
   },
   [RC_VERIFICATION_API_PATH]: {
