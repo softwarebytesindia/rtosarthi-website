@@ -161,7 +161,28 @@ export const PAGE_SEO = {
     description:
       'Vehicle make and model API for India: get maker, model, class, body type, fuel, BS norms, CC, seating, colour & manufacturing year from a vehicle number. From ₹1.5 per search.',
     path: '/vehicle-make-and-model-api',
-    keywords: 'vehicle make and model API, vehicle make model API, car make and model API, car make and model API India, vehicle make and model by registration number, make and model lookup API, vehicle model API, vehicle manufacturer API, vehicle number to make and model, find car model by number plate API, bike make and model API, vehicle specification API, vehicle fuel type API, vehicle CC API, vehicle manufacturing year API, vehicle make model API for insurance, vehicle make model API for spare parts, RTO Sarthi make and model API',
+    keywords: 'vehicle make and model API, vehicle make model API, vehicle make and model by registration number, make and model lookup API, vehicle model API, vehicle manufacturer API, vehicle number to make and model, bike make and model API, vehicle specification API, vehicle fuel type API, vehicle CC API, vehicle manufacturing year API, vehicle make model API for insurance, vehicle make model API for spare parts, RTO Sarthi make and model API',
+  },
+  '/car-make-model-api': {
+    title: `Car Make and Model API India - Car Model & Variant by Number from ₹1.5 | RTO Sarthi`,
+    description:
+      'Car make and model API for India: get any car’s maker, model, variant, fuel, body type, engine CC, seating, colour & manufacturing year from its registration number as JSON. From ₹1.5.',
+    path: '/car-make-model-api',
+    keywords: 'car make model API, car make and model API, car make and model API India, car model API India, car make model lookup API, car model by number plate API, car model by registration number, find car model by number, car variant API, car variant by number plate, car number to model API, car manufacturer API India, car fuel type API, car body type API, car make model API for insurance, car make model API for accessories, car make model API for used cars, car make model JSON API, car make model API price, RTO Sarthi car make and model API',
+  },
+  '/car-owner-details-api': {
+    title: `Car Owner Details API India - Verify Car Owner by Number from ₹1.5 | RTO Sarthi`,
+    description:
+      'Car owner details API for India: get the registered owner name, father’s name, owner count, address & financer of any car number as JSON, with model, chassis & engine. For ownership verification. From ₹1.5.',
+    path: '/car-owner-details-api',
+    keywords: 'car owner details API, car owner details API India, car owner name API, car owner details by number API, car owner details by registration number, car number owner details API, find car owner by number API, car owner verification API, car ownership verification API, car owner check API, car owner count API, car owner name by number plate, car owner details for used car, car owner details for car loan, car owner details for insurance, car financer details API, car RC owner details API, car owner details JSON API, car owner details API price, RTO Sarthi car owner details API',
+  },
+  '/challan-api-india': {
+    title: `Challan API India - Check E-Challan Details by Vehicle Number | RTO Sarthi`,
+    description:
+      'Challan API for India: get pending challan count & amount of any vehicle number, with each challan’s number, date, fine, offence, place, authority & paid status as JSON. For dealers, fleets & lenders.',
+    path: '/challan-api-india',
+    keywords: 'challan API India, challan API, e-challan API, e challan API India, echallan API, traffic challan API, vehicle challan API, challan details API, challan check API, challan status API, pending challan API, e-challan status API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
   },
   '/vehicle-insurance-api': {
     title: `Vehicle Insurance API - Check Insurance Status by Vehicle Number | RTO Sarthi`,

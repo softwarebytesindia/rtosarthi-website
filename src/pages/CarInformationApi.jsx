@@ -131,6 +131,7 @@ export default function CarInformationApi() {
       }}
       related={[
         { to: '/car-details-api', label: 'Car details API' },
+        { to: '/car-owner-details-api', label: 'Car owner details API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
       ]}

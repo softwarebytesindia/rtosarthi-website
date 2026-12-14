@@ -131,6 +131,7 @@ export default function VehicleMakeModelApi() {
         ],
       }}
       related={[
+        { to: '/car-make-model-api', label: 'Car make and model API' },
         { to: '/car-details-api', label: 'Car details API' },
         { to: '/vehicle-details-api', label: 'Vehicle details API India' },
         { to: '/vehicle-information-api', label: 'Vehicle information API' },

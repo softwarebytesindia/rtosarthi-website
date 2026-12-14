@@ -34,6 +34,9 @@ import CarDetailsApi from './pages/CarDetailsApi'
 import CarInformationApi from './pages/CarInformationApi'
 import MotorcycleApi from './pages/MotorcycleApi'
 import VehicleMakeModelApi from './pages/VehicleMakeModelApi'
+import CarMakeModelApi from './pages/CarMakeModelApi'
+import CarOwnerDetailsApi from './pages/CarOwnerDetailsApi'
+import ChallanApiIndia from './pages/ChallanApiIndia'
 import RcDownloadSoftware from './pages/RcDownloadSoftware'
 import DrivingLicenceDownloadSoftware from './pages/DrivingLicenceDownloadSoftware'
 import RtoAgentSoftwareFreeDownload from './pages/RtoAgentSoftwareFreeDownload'
@@ -103,6 +106,9 @@ export default function AppRoutes() {
         <Route path="car-information-api" element={<CarInformationApi />} />
         <Route path="motorcycle-api-india" element={<MotorcycleApi />} />
         <Route path="vehicle-make-and-model-api" element={<VehicleMakeModelApi />} />
+        <Route path="car-make-model-api" element={<CarMakeModelApi />} />
+        <Route path="car-owner-details-api" element={<CarOwnerDetailsApi />} />
+        <Route path="challan-api-india" element={<ChallanApiIndia />} />
         <Route path="rc-download-software" element={<RcDownloadSoftware />} />
         <Route path="driving-licence-download-software" element={<DrivingLicenceDownloadSoftware />} />
         <Route path="rto-agent-software-free-download" element={<RtoAgentSoftwareFreeDownload />} />

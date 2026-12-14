@@ -21,6 +21,9 @@ import { vehicleDetailsApiIndiaFaqs, VEHICLE_DETAILS_API_INDIA_PATH } from '../d
 import { makeModelApiFaqs, MAKE_MODEL_API_PATH } from '../data/makeModelApi'
 import { vehicleDataApiFaqs, VEHICLE_DATA_API_PATH } from '../data/vehicleDataApi'
 import { carDetailsApiFaqs, CAR_DETAILS_API_PATH } from '../data/carDetailsApi'
+import { carMakeModelApiFaqs, CAR_MAKE_MODEL_API_PATH } from '../data/carMakeModelApi'
+import { carOwnerDetailsApiFaqs, CAR_OWNER_DETAILS_API_PATH } from '../data/carOwnerDetailsApi'
+import { challanApiFaqs, CHALLAN_API_PATH } from '../data/challanApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
 import { homeFaqs } from '../data/home'
@@ -114,7 +117,7 @@ const PRODUCT_PAGES = {
   [MAKE_MODEL_API_PATH]: {
     name: 'Vehicle Make and Model API',
     faqs: makeModelApiFaqs,
-    alternateName: ['Car Make and Model API', 'Vehicle Make Model Lookup API'],
+    alternateName: ['Vehicle Make Model API', 'Vehicle Make Model Lookup API'],
     category: 'DeveloperApplication',
     offer: { price: '1.5', description: 'Starting price per successful vehicle search' },
     features: [
@@ -172,6 +175,38 @@ const PRODUCT_PAGES = {
       'Engine CC, emission norms, seating, colour and manufacturing year',
       'Owner count, chassis and engine number',
       'Insurance and PUC validity',
+      'Cars from all states of India, including BH series',
+      'Pay only for successful searches',
+    ],
+  },
+  [CAR_MAKE_MODEL_API_PATH]: {
+    name: 'Car Make and Model API',
+    faqs: carMakeModelApiFaqs,
+    alternateName: ['Car Make Model API', 'Car Model and Variant API'],
+    category: 'DeveloperApplication',
+    offer: { price: '1.5', description: 'Starting price per successful car search' },
+    features: [
+      'Car make, model and variant by registration number as JSON',
+      'Fuel type and emission norms',
+      'Body type and vehicle class',
+      'Engine CC and seating capacity',
+      'Colour and manufacturing month and year',
+      'Cars of every maker from all states of India, including BH series',
+      'Pay only for successful searches',
+    ],
+  },
+  [CAR_OWNER_DETAILS_API_PATH]: {
+    name: 'Car Owner Details API',
+    faqs: carOwnerDetailsApiFaqs,
+    alternateName: ['Car Owner Verification API', 'Car Ownership Verification API'],
+    category: 'DeveloperApplication',
+    offer: { price: '1.5', description: 'Starting price per successful car search' },
+    features: [
+      'Registered owner name by car number as JSON',
+      'Father’s or husband’s name and address',
+      'Owner serial number (owner count)',
+      'Financer (hypothecation) details',
+      'Make, model, chassis and engine number',
       'Cars from all states of India, including BH series',
       'Pay only for successful searches',
     ],
@@ -235,6 +270,21 @@ const PRODUCT_PAGES = {
       'Chassis and engine number, registration date',
       'Vehicles from all states of India',
       'Only for GST-registered businesses after KYC',
+    ],
+  },
+  [CHALLAN_API_PATH]: {
+    name: 'Challan API India',
+    faqs: challanApiFaqs,
+    alternateName: ['E-Challan API', 'Traffic Challan API', 'Vehicle Challan Details API'],
+    category: 'DeveloperApplication',
+    offer: null,
+    features: [
+      'Pending challan count and total amount by vehicle number as JSON',
+      'Challan number, date and fine amount',
+      'Offence, place, state and issuing authority',
+      'Pending, paid and disposed status with challan history',
+      'Cars, two-wheelers and commercial vehicles across India',
+      'Volume-based pricing',
     ],
   },
   [DL_VERIFICATION_API_PATH]: {

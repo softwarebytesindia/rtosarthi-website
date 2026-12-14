@@ -64,7 +64,7 @@ export default function CarDetailsApi() {
           </>,
           <>
             Only need make and model? See the{' '}
-            <Link to="/vehicle-make-and-model-api" className={linkClass}>vehicle make and model API</Link>. For bikes,
+            <Link to="/car-make-model-api" className={linkClass}>car make and model API</Link>. For bikes,
             trucks and every other vehicle, see the{' '}
             <Link to="/vehicle-details-api" className={linkClass}>vehicle details API</Link>.
           </>,
