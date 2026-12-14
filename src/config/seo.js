@@ -178,11 +178,18 @@ export const PAGE_SEO = {
     keywords: 'car owner details API, car owner details API India, car owner name API, car owner details by number API, car owner details by registration number, car number owner details API, find car owner by number API, car owner verification API, car ownership verification API, car owner check API, car owner count API, car owner name by number plate, car owner details for used car, car owner details for car loan, car owner details for insurance, car financer details API, car RC owner details API, car owner details JSON API, car owner details API price, RTO Sarthi car owner details API',
   },
   '/challan-api-india': {
-    title: `Challan API India - Check E-Challan Details by Vehicle Number | RTO Sarthi`,
+    title: `Challan API India - Check Pending Challans & Fines by Vehicle Number | RTO Sarthi`,
     description:
       'Challan API for India: get pending challan count & amount of any vehicle number, with each challan’s number, date, fine, offence, place, authority & paid status as JSON. For dealers, fleets & lenders.',
     path: '/challan-api-india',
-    keywords: 'challan API India, challan API, e-challan API, e challan API India, echallan API, traffic challan API, vehicle challan API, challan details API, challan check API, challan status API, pending challan API, e-challan status API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
+    keywords: 'challan API India, challan API, traffic challan API, vehicle challan API, challan details API, challan check API, pending challan API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
+  },
+  '/e-challan-api': {
+    title: `E-Challan API - Check E-Challan Status & New Challan Alerts by Vehicle Number | RTO Sarthi`,
+    description:
+      'E-challan API: check e-challan status of any vehicle number - challan number, date & time, fine, offence, place, authority and pending, paid or disposed status as JSON. Build new e-challan alerts for fleets & apps.',
+    path: '/e-challan-api',
+    keywords: 'e-challan API, e challan API, echallan API, e-challan API India, e challan API India, e-challan status API, e-challan status check API, e-challan check by vehicle number API, e-challan details API, e-challan alert API, new challan alert API, camera challan API, online challan check API, e-challan API for fleet, e-challan API for car rental, e-challan API for apps, e-challan JSON API, e-challan API provider, e-challan API price, RTO Sarthi e-challan API',
   },
   '/vehicle-insurance-api': {
     title: `Vehicle Insurance API - Check Insurance Status by Vehicle Number | RTO Sarthi`,

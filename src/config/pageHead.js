@@ -24,6 +24,7 @@ import { carDetailsApiFaqs, CAR_DETAILS_API_PATH } from '../data/carDetailsApi'
 import { carMakeModelApiFaqs, CAR_MAKE_MODEL_API_PATH } from '../data/carMakeModelApi'
 import { carOwnerDetailsApiFaqs, CAR_OWNER_DETAILS_API_PATH } from '../data/carOwnerDetailsApi'
 import { challanApiFaqs, CHALLAN_API_PATH } from '../data/challanApi'
+import { eChallanApiFaqs, E_CHALLAN_API_PATH } from '../data/eChallanApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
 import { homeFaqs } from '../data/home'
@@ -275,7 +276,7 @@ const PRODUCT_PAGES = {
   [CHALLAN_API_PATH]: {
     name: 'Challan API India',
     faqs: challanApiFaqs,
-    alternateName: ['E-Challan API', 'Traffic Challan API', 'Vehicle Challan Details API'],
+    alternateName: ['Traffic Challan API', 'Vehicle Challan Details API'],
     category: 'DeveloperApplication',
     offer: null,
     features: [
@@ -284,6 +285,22 @@ const PRODUCT_PAGES = {
       'Offence, place, state and issuing authority',
       'Pending, paid and disposed status with challan history',
       'Cars, two-wheelers and commercial vehicles across India',
+      'Volume-based pricing',
+    ],
+  },
+  [E_CHALLAN_API_PATH]: {
+    name: 'E-Challan API',
+    faqs: eChallanApiFaqs,
+    alternateName: ['E-Challan Status API', 'E-Challan Alert API'],
+    category: 'DeveloperApplication',
+    offer: null,
+    features: [
+      'E-challan status by vehicle number as JSON',
+      'E-challan number, date and time, and fine amount',
+      'Offence, place and issuing authority',
+      'Pending, paid and disposed status',
+      'Officer and camera e-challans',
+      'Scheduled checks for new e-challan alerts',
       'Volume-based pricing',
     ],
   },

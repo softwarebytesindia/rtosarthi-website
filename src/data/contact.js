@@ -46,6 +46,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/car-make-model-api': apiMsg('Car Make and Model API'),
   '/car-owner-details-api': apiMsg('Car Owner Details API'),
   '/challan-api-india': apiMsg('Challan API'),
+  '/e-challan-api': apiMsg('E-Challan API'),
   '/api-terms-of-use': apiMsg('your Vehicle APIs'),
 
   // Software

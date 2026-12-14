@@ -80,6 +80,8 @@ export default function ChallanApiIndia() {
           </>,
           <>
             The challan API is for checking challans only. Challans are paid through the official e-challan channels.
+            Want alerts when a new challan is issued? See the{' '}
+            <Link to="/e-challan-api" className={linkClass}>e-challan API</Link>.
             Need RC, insurance, PUC and fitness for the same vehicle? See the{' '}
             <Link to="/vehicle-information-api" className={linkClass}>vehicle information API</Link>. Not a
             developer? Check challan status in{' '}
@@ -149,6 +151,7 @@ export default function ChallanApiIndia() {
         ],
       }}
       related={[
+        { to: '/e-challan-api', label: 'E-challan API' },
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
         { to: '/vehicle-insurance-api', label: 'Vehicle insurance API' },

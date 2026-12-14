@@ -1,0 +1,44 @@
+export const E_CHALLAN_API_PATH = '/e-challan-api'
+
+export const eChallanApiFaqs = [
+  {
+    q: 'What is an e-challan API?',
+    a: 'An e-challan API lets your software check the electronic traffic challans recorded against a vehicle number. The RTO Sarthi e-challan API returns the pending e-challan count and amount and, for each e-challan, its number, date and time, fine, offence, place, issuing authority and status (pending, paid or disposed), as JSON.',
+  },
+  {
+    q: 'What is an e-challan?',
+    a: 'An e-challan is a traffic challan issued electronically instead of on paper, either by a traffic officer using a handheld device or automatically from a traffic camera. It is linked to the vehicle number, so the registered owner is responsible for it even if someone else was driving.',
+  },
+  {
+    q: 'How do I check e-challan status by vehicle number?',
+    a: 'Send the vehicle number to the RTO Sarthi e-challan API and read the status of each e-challan in the response: pending, paid or disposed. Without writing code, RTO Sarthi’s vehicle information software shows e-challan status for any vehicle number.',
+  },
+  {
+    q: 'Can I get alerts when a new e-challan is issued?',
+    a: 'Yes, by checking on a schedule. Your software sends your vehicle numbers to the API, for example once a day, compares the result with the last check and alerts you or the vehicle owner when a new e-challan number appears.',
+  },
+  {
+    q: 'Does the API show camera challans?',
+    a: 'Yes. E-challans recorded against the vehicle number are returned whether they were issued by a traffic officer or generated from a traffic camera, wherever they are available on the e-challan record.',
+  },
+  {
+    q: 'Can I find out which driver got the e-challan?',
+    a: 'The API returns the date, time and place of each e-challan, not the driver. Fleet and rental companies match that date and time with their own trip or duty records to find who was driving.',
+  },
+  {
+    q: 'Can I pay an e-challan through the API?',
+    a: 'No. The RTO Sarthi e-challan API is for checking e-challans only. E-challans are paid through the official e-challan payment channels or settled as directed by the court or traffic authority.',
+  },
+  {
+    q: 'What does the e-challan API cost?',
+    a: 'Pricing depends on how many vehicles you check and how often. Contact RTO Sarthi on call or WhatsApp with your number of vehicles and check frequency, and we will share a quote.',
+  },
+  {
+    q: 'Does it cover e-challans from every state?',
+    a: 'It covers e-challans recorded against the vehicle number from states and cities across India. A few city traffic police departments keep some challans on their own systems, and challans that exist only there may not appear in the response.',
+  },
+  {
+    q: 'Is RTO Sarthi the government e-challan portal?',
+    a: 'No. RTO Sarthi is an independent private software company from Raipur. It is not the e-challan, Vahan or Parivahan portal and is not part of the Ministry of Road Transport and Highways, NIC or any traffic police department.',
+  },
+]
