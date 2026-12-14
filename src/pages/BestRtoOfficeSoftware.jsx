@@ -11,7 +11,9 @@ import {
   IconShield,
 } from '../components/Icons'
 import { bestRtoOfficeFaqs } from '../data/bestRtoOffice'
-import { whatsappUrl } from '../data/contact'
+import { getWhatsappUrlForPath } from '../data/contact'
+
+const whatsappUrl = getWhatsappUrlForPath('/best-rto-office-software')
 import { LOOKUP_PRICE } from '../data/vehicleInfo'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>

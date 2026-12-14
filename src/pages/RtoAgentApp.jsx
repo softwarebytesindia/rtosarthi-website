@@ -12,7 +12,9 @@ import {
 } from '../components/Icons'
 import { rtoAgentAppFaqs } from '../data/rtoAgentApp'
 import { APP_URL } from '../data/freeDownload'
-import { whatsappUrl } from '../data/contact'
+import { getWhatsappUrlForPath } from '../data/contact'
+
+const whatsappUrl = getWhatsappUrlForPath('/rto-agent-app')
 import { LOOKUP_PRICE } from '../data/vehicleInfo'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>

@@ -16,6 +16,7 @@ import ParivahanApi from './pages/ParivahanApi'
 import VehicleLookupApi from './pages/VehicleLookupApi'
 import VehicleInsuranceApi from './pages/VehicleInsuranceApi'
 import VehicleRcVerificationApi from './pages/VehicleRcVerificationApi'
+import DlVerificationApi from './pages/DlVerificationApi'
 import VehicleVerificationApi from './pages/VehicleVerificationApi'
 import RcToChassisApi from './pages/RcToChassisApi'
 import RcToRegistrationDateApi from './pages/RcToRegistrationDateApi'
@@ -79,6 +80,7 @@ export default function AppRoutes() {
         <Route path="vehicle-lookup-api" element={<VehicleLookupApi />} />
         <Route path="vehicle-insurance-api" element={<VehicleInsuranceApi />} />
         <Route path="vehicle-rc-verification-api" element={<VehicleRcVerificationApi />} />
+        <Route path="dl-verification-api" element={<DlVerificationApi />} />
         <Route path="vehicle-verification-api" element={<VehicleVerificationApi />} />
         <Route path="rc-to-chassis-number-api" element={<RcToChassisApi />} />
         <Route path="rc-to-registration-date-api" element={<RcToRegistrationDateApi />} />

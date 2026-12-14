@@ -11,7 +11,9 @@ import {
   IconChart,
 } from '../components/Icons'
 import { cloudRtoFaqs } from '../data/cloudRto'
-import { whatsappUrl } from '../data/contact'
+import { getWhatsappUrlForPath } from '../data/contact'
+
+const whatsappUrl = getWhatsappUrlForPath('/cloud-rto-software')
 import { LOOKUP_PRICE } from '../data/vehicleInfo'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>

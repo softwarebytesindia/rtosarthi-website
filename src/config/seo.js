@@ -170,6 +170,13 @@ export const PAGE_SEO = {
     path: '/vehicle-rc-verification-api',
     keywords: 'vehicle RC verification API, RC verification API, RC verification API India, vehicle RC verification, RC check API, verify RC by vehicle number API, RC details verification API, RC owner verification API, chassis number verification API, engine number verification API, RC status check API, RC verification API for loan, RC verification API for insurance, RC verification API for used cars, bulk RC verification API, RC verification API price, RC verification API provider, RTO Sarthi RC verification API',
   },
+  '/dl-verification-api': {
+    title: `DL Verification API - Verify Driving Licence by DL Number | RTO Sarthi`,
+    description:
+      'DL verification API for India: verify any driving licence by DL number - name, DOB, status, validity, vehicle classes (COV), issuing RTO, address & photo as JSON. All states.',
+    path: '/dl-verification-api',
+    keywords: 'DL verification API, driving licence verification API, driving license verification API India, DL verification API India, DL check API, verify driving licence by DL number API, driving licence details API, DL details API, driving licence status check API, DL validity check API, driving licence validity API, DL number verification API, driver verification API, driver onboarding API, DL verification API for fleet, DL verification API for cab aggregators, DL verification API for rentals, bulk DL verification API, DL verification API provider, RTO Sarthi DL verification API',
+  },
   '/vehicle-verification-api': {
     title: `Vehicle Verification API India - Verify Vehicle by Number from ₹1.5 | RTO Sarthi`,
     description:

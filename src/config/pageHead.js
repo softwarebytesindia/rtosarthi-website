@@ -6,6 +6,7 @@ import { parivahanApiFaqs, PARIVAHAN_API_PATH } from '../data/parivahanApi'
 import { lookupApiFaqs, LOOKUP_API_PATH } from '../data/lookupApi'
 import { insuranceApiFaqs, INSURANCE_API_PATH } from '../data/insuranceApi'
 import { rcVerificationApiFaqs, RC_VERIFICATION_API_PATH } from '../data/rcVerificationApi'
+import { dlVerificationApiFaqs, DL_VERIFICATION_API_PATH } from '../data/dlVerificationApi'
 import { vehicleVerificationApiFaqs, VEHICLE_VERIFICATION_API_PATH } from '../data/vehicleVerificationApi'
 import { rcToChassisApiFaqs, RC_TO_CHASSIS_API_PATH } from '../data/rcToChassisApi'
 import { rcToRegistrationDateApiFaqs, RC_TO_REGISTRATION_DATE_API_PATH } from '../data/rcToRegistrationDateApi'
@@ -216,6 +217,21 @@ const PRODUCT_PAGES = {
       'Vehicles from all states of India',
       'Pay only for successful searches',
       'Usage and remaining searches in every response',
+    ],
+  },
+  [DL_VERIFICATION_API_PATH]: {
+    name: 'DL Verification API',
+    faqs: dlVerificationApiFaqs,
+    alternateName: ['Driving Licence Verification API', 'Driving License Verification API', 'DL Check API'],
+    category: 'DeveloperApplication',
+    offer: null,
+    features: [
+      'Driving licence details by DL number and date of birth as JSON',
+      'Holder name, father’s name, date of birth, address and photo',
+      'Licence status with non-transport and transport validity',
+      'Vehicle classes (COV) with issue dates',
+      'Issuing RTO',
+      'Licences from all states of India',
     ],
   },
   [RC_VERIFICATION_API_PATH]: {

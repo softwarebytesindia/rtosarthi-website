@@ -7,7 +7,9 @@ import Button from '../components/Button'
 import { IconCheck, IconPhone, IconUpload, IconShield, IconUsers } from '../components/Icons'
 import { coreFeatures } from '../data/features'
 import { freeDownloadFaqs, APP_URL } from '../data/freeDownload'
-import { whatsappUrl } from '../data/contact'
+import { getWhatsappUrlForPath } from '../data/contact'
+
+const whatsappUrl = getWhatsappUrlForPath('/rto-agent-software-free-download')
 import {
   container,
   section,

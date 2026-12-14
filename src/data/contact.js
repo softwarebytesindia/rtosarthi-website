@@ -4,7 +4,79 @@ export const PHONE_PRIMARY = '6264682508'
 export const PHONE_SECONDARY = '9202469725'
 export const EMAIL = 'rtosarthi@gmail.com'
 
-export const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hello RTO Sarthi, I would like to know more about your software.')}`
+const DEFAULT_WHATSAPP_MESSAGE = 'Hello RTO Sarthi, I would like to know more about your software.'
+
+export function getWhatsappUrl(message = DEFAULT_WHATSAPP_MESSAGE) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+}
+
+export const whatsappUrl = getWhatsappUrl()
+
+/**
+ * Page-specific WhatsApp messages, keyed by route path.
+ * Lets us tell from the first message which product/API a lead is interested in.
+ */
+const apiMsg = (name) => `Hello RTO Sarthi, I want to know about ${name}.`
+
+export const WHATSAPP_PAGE_MESSAGES = {
+  // APIs
+  '/vehicle-information-api': apiMsg('Vehicle Information API'),
+  '/vahan-api': apiMsg('Vahan API'),
+  '/parivahan-api': apiMsg('Parivahan API'),
+  '/vehicle-lookup-api': apiMsg('Vehicle Lookup API'),
+  '/vehicle-insurance-api': apiMsg('Vehicle Insurance API'),
+  '/vehicle-rc-verification-api': apiMsg('RC Verification API'),
+  '/vehicle-verification-api': apiMsg('Vehicle Verification API'),
+  '/dl-verification-api': apiMsg('DL Verification API'),
+  '/rc-to-chassis-number-api': apiMsg('RC to Chassis Number API'),
+  '/rc-to-registration-date-api': apiMsg('RC to Registration Date API'),
+  '/vehicle-puc-details-api': apiMsg('Vehicle PUC Details API'),
+  '/vehicle-fitness-details-api': apiMsg('Vehicle Fitness Details API'),
+  '/rc-to-road-tax-details-api': apiMsg('RC to Road Tax Details API'),
+  '/vehicle-to-hsrp-details-api': apiMsg('Vehicle to HSRP Details API'),
+  '/chassis-number-to-vehicle-api': apiMsg('Chassis Number to Vehicle API'),
+  '/vehicle-registration-details-api': apiMsg('Vehicle Registration Details API'),
+  '/vehicle-details-api': apiMsg('Vehicle Details API'),
+  '/vehicle-data-api': apiMsg('Vehicle Data API'),
+  '/car-details-api': apiMsg('Car Details API'),
+  '/car-information-api': apiMsg('Car Information API'),
+  '/motorcycle-api-india': apiMsg('Motorcycle API'),
+  '/vehicle-make-and-model-api': apiMsg('Vehicle Make and Model API'),
+  '/api-terms-of-use': apiMsg('your Vehicle APIs'),
+
+  // Software
+  '/vehicle-number-to-mobile-number-software': apiMsg('Vehicle Number to Mobile Number Software'),
+  '/vehicle-information-software': apiMsg('Vehicle Information Software'),
+  '/vehicle-details-software': apiMsg('Vehicle Details Software'),
+  '/rc-verification-software': apiMsg('RC Verification Software'),
+  '/rc-download-software': apiMsg('RC Download Software'),
+  '/puc-agent-software': apiMsg('PUC Agent Software'),
+  '/rto-management-software': apiMsg('RTO Management Software'),
+  '/rto-agent-software-free-download': apiMsg('RTO Agent Software (Free Download)'),
+  '/rto-agent-app': apiMsg('RTO Agent App'),
+  '/rto-offline-software': apiMsg('RTO Offline Software'),
+  '/best-rto-office-software': apiMsg('RTO Office Software'),
+  '/cloud-rto-software': apiMsg('Cloud RTO Software'),
+  '/rto-agent-crm-software': apiMsg('RTO Agent CRM Software'),
+  '/rto-agent-lead-management-software': apiMsg('RTO Agent Lead Management Software'),
+  '/document-expiry-reminder-software': apiMsg('Document Expiry Reminder Software'),
+  '/vehicle-document-expiry-reminder-software': apiMsg('Vehicle Document Expiry Reminder Software'),
+  '/national-permit-renewal-reminder-software': apiMsg('National Permit Renewal Reminder Software'),
+  '/driving-licence-software': apiMsg('Driving Licence Software'),
+  '/learning-licence-software': apiMsg('Learning Licence Software'),
+  '/driving-licence-management-system': apiMsg('Driving Licence Management System'),
+  '/driving-school-software': apiMsg('Driving School Software'),
+  '/driving-school-management-software': apiMsg('Driving School Management Software'),
+  '/driving-school-management-system': apiMsg('Driving School Management System'),
+  '/best-driving-school-software-india': apiMsg('Driving School Software'),
+  '/driving-school-crm': apiMsg('Driving School CRM'),
+}
+
+/** WhatsApp link with a message matching the page the visitor is on (falls back to the generic message). */
+export function getWhatsappUrlForPath(pathname = '/') {
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
+  return getWhatsappUrl(WHATSAPP_PAGE_MESSAGES[path] || DEFAULT_WHATSAPP_MESSAGE)
+}
 
 export const SOCIAL_LINKS = {
   linkedin: 'https://www.linkedin.com/company/rto-sarthi/',
