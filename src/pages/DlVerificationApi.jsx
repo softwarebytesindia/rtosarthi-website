@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import ProductLanding from '../components/ProductLanding'
 import { IconShield, IconCheck, IconWallet, IconCar, IconUsers, IconCode, IconMapPin, IconDocument } from '../components/Icons'
-import { dlVerificationApiFaqs } from '../data/dlVerificationApi'
+import { dlVerificationApiFaqs, DL_API_PRICE } from '../data/dlVerificationApi'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>
 const linkClass = 'font-semibold text-brand-800 hover:underline'
@@ -64,8 +64,8 @@ export default function DlVerificationApi() {
   return (
     <ProductLanding
       hero={{
-        title: 'Drivers License Verification API India — Verify Any Indian Driving Licence by DL Number & Date of Birth',
-        intro: 'The RTO Sarthi drivers license verification API checks an Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds. It is also called a DL verification API or driving licence verification API.',
+        title: `Driving License Verification API India — Verify Driving Licence by DL Number & Date of Birth, from ${DL_API_PRICE}`,
+        intro: `The RTO Sarthi driving license verification API checks an Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds. Pricing starts at ${DL_API_PRICE} per verification. It is also called a DL verification API or driving licence verification API.`,
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
@@ -73,7 +73,7 @@ export default function DlVerificationApi() {
       ]}
       overview={{
         label: 'Driving licence verification API',
-        title: 'Drivers license verification API for driver onboarding and KYC',
+        title: 'Driving license verification API for driver onboarding and KYC',
         description: 'Name, status, validity and vehicle classes checked automatically in your software.',
         paragraphs: [
           <>
@@ -82,10 +82,11 @@ export default function DlVerificationApi() {
             {s('Driving licence verification')} means checking the details against the licence record, not trusting the card.
           </>,
           <>
-            The {s('RTO Sarthi drivers license verification API')} does that from the DL number and date of birth. Your software
+            The {s('RTO Sarthi driving license verification API')} does that from the DL number and date of birth. Your software
             gets the holder’s name, father’s name, licence status, non-transport and transport validity, the{' '}
             {s('vehicle classes the driver is allowed to drive')}, issuing RTO, address and photo, ready to match with
-            the driver’s KYC. It works for licences from {s('every state of India')}.
+            the driver’s KYC. It works for licences from {s('every state of India')} and
+            starts at {s(`${DL_API_PRICE} per verification`)}.
           </>,
           <>
             Need to verify the vehicle as well? Use the{' '}
@@ -105,7 +106,7 @@ export default function DlVerificationApi() {
         ],
       }}
       steps={{
-        title: 'How the drivers license verification API works',
+        title: 'How the driving license verification API works',
         description: 'Live in your software, usually the same day.',
         items: [
           { title: 'Get an API key', description: 'Contact us and tell us your monthly verification volume. We create a private API key for your business.' },
@@ -174,7 +175,7 @@ export default function DlVerificationApi() {
       ]}
       features={{
         label: 'Use cases',
-        title: 'Drivers license verification API use cases',
+        title: 'Driving license verification API use cases',
         description: 'Verify drivers from their licence number, for every kind of business.',
         items: [
           { icon: <IconUsers />, variant: 'brand', title: 'Driver onboarding', description: 'Verify every cab, auto, bike-taxi or delivery driver before they join your platform.' },
@@ -188,17 +189,22 @@ export default function DlVerificationApi() {
         ],
       }}
       checklist={{
-        id: 'details',
-        label: 'Licence details',
-        title: 'Driving licence details returned by the API',
-        description: 'Everything you need to verify a driver from one DL number.',
+        id: 'pricing',
+        label: 'Pricing & details',
+        title: `Driving license verification API price: from ${DL_API_PRICE} per verification`,
+        description: 'Every verification returns the full set of licence details below.',
+        price: {
+          caption: 'Starts at',
+          amount: DL_API_PRICE,
+          text: 'per verification. Your exact price depends on your monthly volume.',
+        },
         listTitle: 'DL details returned',
         items: [
           'Holder name', 'Father’s / husband’s name', 'Date of birth', 'Licence status (active / expired)',
           'Date of issue', 'Non-transport validity', 'Transport validity', 'Vehicle classes (COV) with issue dates',
           'Issuing RTO', 'Address', 'Photo',
         ],
-        note: 'Details are returned wherever they are available on the licence record. Contact us for pricing based on your volume.',
+        note: 'Details are returned wherever they are available on the licence record.',
       }}
       audiences={{
         title: 'Who uses a driving licence verification API?',
@@ -217,13 +223,13 @@ export default function DlVerificationApi() {
         { to: '/driving-licence-software', label: 'Driving licence software' },
       ]}
       faq={{
-        title: 'Drivers license verification API — FAQ',
+        title: 'Driving license verification API — FAQ',
         description: 'Licence details, validity, vehicle classes and pricing.',
         items: dlVerificationApiFaqs,
       }}
       cta={{
-        title: 'Get your drivers license verification API key',
-        text: 'Contact RTO Sarthi on call or WhatsApp for your API key and pricing, and verify any driving licence in seconds.',
+        title: `Get your driving license verification API key, from ${DL_API_PRICE}`,
+        text: 'Contact RTO Sarthi on call or WhatsApp with your monthly volume for an API key and a quote.',
       }}
     />
   )

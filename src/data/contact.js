@@ -34,7 +34,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/vehicle-rc-verification-api': apiMsg('RC Verification API'),
   '/vehicle-rc-with-financer-details-api': apiMsg('Vehicle RC with Financer Details API'),
   '/vehicle-verification-api': apiMsg('Vehicle Verification API'),
-  '/drivers-license-verification-api': apiMsg('Drivers License Verification API'),
+  '/driving-license-verification-api-india': apiMsg('Driving License Verification API'),
   '/rc-to-mobile-number-api': apiMsg('RC to Mobile Number API'),
   '/rc-to-chassis-number-api': apiMsg('RC to Chassis Number API'),
   '/rc-to-registration-date-api': apiMsg('RC to Registration Date API'),

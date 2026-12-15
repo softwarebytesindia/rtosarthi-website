@@ -273,10 +273,10 @@ export default function DrivingLicenceDownloadSoftware() {
                 </p>
               </div>
             </Link>
-            <Link to="/drivers-license-verification-api" className={cn(glassCard, 'flex gap-4 p-6')}>
+            <Link to="/driving-license-verification-api-india" className={cn(glassCard, 'flex gap-4 p-6')}>
               <FeatureIcon icon={<IconShield />} variant="brand" className="mb-0 shrink-0" />
               <div>
-                <h3 className="font-display mb-2 text-lg font-semibold text-slate-900">Drivers license verification API</h3>
+                <h3 className="font-display mb-2 text-lg font-semibold text-slate-900">Driving license verification API</h3>
                 <p className={bodyMuted}>
                   Verify driving licences automatically in your own app, website or onboarding system.
                 </p>

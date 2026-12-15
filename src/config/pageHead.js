@@ -308,11 +308,11 @@ const PRODUCT_PAGES = {
     ],
   },
   [DL_VERIFICATION_API_PATH]: {
-    name: 'Drivers License Verification API',
+    name: 'Driving License Verification API',
     faqs: dlVerificationApiFaqs,
-    alternateName: ['Driving Licence Verification API', 'Driving License Verification API', 'DL Verification API'],
+    alternateName: ['Driving Licence Verification API', 'Drivers License Verification API', 'DL Verification API'],
     category: 'DeveloperApplication',
-    offer: null,
+    offer: { price: '1', description: 'Starting price per verification' },
     features: [
       'Driving licence details by DL number and date of birth as JSON',
       'Holder name, father’s name, date of birth, address and photo',

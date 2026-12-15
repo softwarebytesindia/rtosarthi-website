@@ -59,7 +59,7 @@ const megaMenu = [
       { label: 'Parivahan API', to: '/parivahan-api' },
       { label: 'Vehicle Details API India', to: '/vehicle-details-api' },
       { label: 'Vehicle RC Verification API', to: '/vehicle-rc-verification-api' },
-      { label: 'Drivers License Verification API', to: '/drivers-license-verification-api' },
+      { label: 'Driving License Verification API', to: '/driving-license-verification-api-india' },
       { label: 'RC to Mobile Number API', to: '/rc-to-mobile-number-api' },
       { label: 'Vehicle Verification API', to: '/vehicle-verification-api' },
       { label: 'Vehicle Fitness Details API', to: '/vehicle-fitness-details-api' },

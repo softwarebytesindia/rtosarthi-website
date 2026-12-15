@@ -93,7 +93,7 @@ export default function AppRoutes() {
         <Route path="vehicle-insurance-api" element={<VehicleInsuranceApi />} />
         <Route path="vehicle-rc-verification-api" element={<VehicleRcVerificationApi />} />
         <Route path="vehicle-rc-with-financer-details-api" element={<VehicleRcFinancerApi />} />
-        <Route path="drivers-license-verification-api" element={<DlVerificationApi />} />
+        <Route path="driving-license-verification-api-india" element={<DlVerificationApi />} />
         <Route path="rc-to-mobile-number-api" element={<RcToMobileNumberApi />} />
         <Route path="vehicle-verification-api" element={<VehicleVerificationApi />} />
         <Route path="rc-to-chassis-number-api" element={<RcToChassisApi />} />
@@ -104,7 +104,6 @@ export default function AppRoutes() {
         <Route path="vehicle-to-hsrp-details-api" element={<VehicleToHsrpDetailsApi />} />
         <Route path="chassis-number-to-vehicle-api" element={<ChassisNumberToVehicleApi />} />
         <Route path="vehicle-registration-details-api" element={<VehicleRegistrationDetailsApi />} />
-        <Route path="dl-verification-api" element={<Navigate to="/drivers-license-verification-api" replace />} />
         <Route path="api-for-vehicle-details" element={<Navigate to="/vehicle-details-api" replace />} />
         <Route path="vehicle-details-api" element={<VehicleDetailsApiIndia />} />
         <Route path="vehicle-data-api" element={<VehicleDataApi />} />

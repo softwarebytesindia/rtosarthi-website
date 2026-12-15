@@ -219,12 +219,12 @@ export const PAGE_SEO = {
     path: '/rc-to-mobile-number-api',
     keywords: 'RC to mobile number API, vehicle number to mobile number API, RC owner details API, vehicle owner details API, vehicle owner mobile number API, RC owner mobile number API, owner details by vehicle number API, vehicle owner verification API, RC to owner name API, vehicle ownership verification API, RC owner details API India, vehicle owner contact API for NBFC, vehicle owner details API for insurance, RC to mobile number API for business, RC to mobile number API provider, RTO Sarthi RC to mobile number API',
   },
-  '/drivers-license-verification-api': {
-    title: `Drivers License Verification API India | Driving Licence Check`,
+  '/driving-license-verification-api-india': {
+    title: `Driving License Verification API India from ₹1 | RTO Sarthi`,
     description:
-      'Drivers license verification API for India: verify a driving licence by DL number & DOB. Get name, photo, status, validity & vehicle classes as JSON.',
-    path: '/drivers-license-verification-api',
-    keywords: 'drivers license verification API, driver\'s license verification API, drivers license verification API India, driver license verification API, DL verification API, driving licence verification API, driving license verification API India, DL verification API India, DL check API, verify driving licence by DL number API, driving licence details API, DL details API, driving licence status check API, DL validity check API, driving licence validity API, DL number verification API, driver verification API, driver onboarding API, DL verification API for fleet, DL verification API for cab aggregators, DL verification API for rentals, bulk DL verification API, DL verification API provider, RTO Sarthi DL verification API',
+      'Driving license verification API for India: verify driving licence by DL number & DOB from ₹1. Get name, photo, status, validity & vehicle class as JSON.',
+    path: '/driving-license-verification-api-india',
+    keywords: 'driving license verification API India, driving license verification API, driving license verification API price, drivers license verification API, driver\'s license verification API, drivers license verification API India, driver license verification API, DL verification API, driving licence verification API, driving license verification API India, DL verification API India, DL check API, verify driving licence by DL number API, driving licence details API, DL details API, driving licence status check API, DL validity check API, driving licence validity API, DL number verification API, driver verification API, driver onboarding API, DL verification API for fleet, DL verification API for cab aggregators, DL verification API for rentals, bulk DL verification API, DL verification API provider, RTO Sarthi DL verification API',
   },
   '/vehicle-verification-api': {
     title: `Vehicle Verification API India - Verify Vehicle by Number from ₹1.5 | RTO Sarthi`,

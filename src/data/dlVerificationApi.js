@@ -1,20 +1,23 @@
-export const DL_VERIFICATION_API_PATH = '/drivers-license-verification-api'
+export const DL_VERIFICATION_API_PATH = '/driving-license-verification-api-india'
+
+/** Starting price per verification; keep in step with the titles in seo.js and the offer in pageHead.js */
+export const DL_API_PRICE = '₹1'
 
 export const dlVerificationApiFaqs = [
   {
-    q: 'What is a drivers license verification API?',
-    a: 'A drivers license verification API lets your software check a driving licence automatically. Send the DL number and date of birth to the RTO Sarthi API and it returns the licence details as JSON: holder name, father’s name, licence status, issue date, non-transport and transport validity, vehicle classes (COV), issuing RTO, address and photo.',
+    q: 'What is a driving license verification API?',
+    a: 'A driving license verification API lets your software check a driving licence automatically. Send the DL number and date of birth to the RTO Sarthi API and it returns the licence details as JSON: holder name, father’s name, licence status, issue date, non-transport and transport validity, vehicle classes (COV), issuing RTO, address and photo.',
   },
   {
     q: 'Is a driving licence verification API the same as a DL verification API?',
-    a: 'Yes. Drivers license verification API, driving licence verification API and DL verification API are different names for the same service. “Driving licence” is the usual Indian spelling and DL is the short form.',
+    a: 'Yes. Driving license verification API, driving licence verification API, drivers license verification API and DL verification API are different names for the same service. “Driving licence” is the usual Indian spelling and DL is the short form.',
   },
   {
     q: 'What details do I need to verify a driving licence?',
     a: 'Two things: the driving licence number and the holder’s date of birth. You do not need to upload a photo or scan of the licence for the API check.',
   },
   {
-    q: 'How do I add drivers license verification to my software?',
+    q: 'How do I add driving license verification to my software?',
     a: 'Get a private API key from RTO Sarthi and connect it to your website, app, HR system or CRM with our integration guide. Your server sends the DL number and date of birth, and reads the JSON response. Keep the API key on your server, never inside a mobile app or web page.',
   },
   {
@@ -46,8 +49,8 @@ export const dlVerificationApiFaqs = [
     a: 'Take it. A driving licence contains personal data, so tell the driver why you are checking it, get their consent, and store only what you need. You are responsible for following the data protection rules that apply to your business.',
   },
   {
-    q: 'What does the drivers license verification API cost?',
-    a: 'Pricing depends on your monthly verification volume. Contact RTO Sarthi on call or WhatsApp and we will share a plan for your business.',
+    q: 'What is the price of the driving license verification API in India?',
+    a: `The RTO Sarthi driving license verification API starts at ${DL_API_PRICE} per verification. Your exact price depends on your monthly volume. Share your expected number of verifications on call or WhatsApp and we will send a quote.`,
   },
   {
     q: 'Can I verify a driving licence without an API?',
