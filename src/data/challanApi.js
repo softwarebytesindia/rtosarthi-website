@@ -1,5 +1,8 @@
 export const CHALLAN_API_PATH = '/challan-api-india'
 
+/** Starting price per check, used by both challan API pages; keep in step with seo.js and the offers in pageHead.js */
+export const CHALLAN_API_PRICE = '₹1'
+
 export const challanApiFaqs = [
   {
     q: 'What is a challan API?',
@@ -39,7 +42,7 @@ export const challanApiFaqs = [
   },
   {
     q: 'What does the challan API cost?',
-    a: 'Pricing depends on your monthly search volume. Contact RTO Sarthi on call or WhatsApp with your expected volume and use case, and we will share a quote.',
+    a: `The RTO Sarthi challan API starts at ${CHALLAN_API_PRICE} per vehicle check. Your exact price depends on your monthly volume. Contact us on call or WhatsApp with your expected volume and use case for a quote.`,
   },
   {
     q: 'Who uses a challan API?',

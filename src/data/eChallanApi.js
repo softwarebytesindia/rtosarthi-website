@@ -1,3 +1,5 @@
+import { CHALLAN_API_PRICE } from './challanApi'
+
 export const E_CHALLAN_API_PATH = '/e-challan-api'
 
 export const eChallanApiFaqs = [
@@ -47,7 +49,7 @@ export const eChallanApiFaqs = [
   },
   {
     q: 'What does the e-challan API cost?',
-    a: 'Pricing depends on how many vehicles you check and how often. Contact RTO Sarthi on call or WhatsApp with your number of vehicles and check frequency, and we will share a quote.',
+    a: `The RTO Sarthi e-challan API starts at ${CHALLAN_API_PRICE} per vehicle check. Your exact price depends on how many vehicles you check and how often. Contact us on call or WhatsApp with these numbers for a quote.`,
   },
   {
     q: 'Does it cover e-challans from every state?',

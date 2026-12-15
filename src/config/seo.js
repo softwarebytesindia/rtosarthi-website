@@ -178,16 +178,16 @@ export const PAGE_SEO = {
     keywords: 'car owner details API, car owner details API India, car owner name API, car owner details by number API, car owner details by registration number, car number owner details API, find car owner by number API, car owner verification API, car ownership verification API, car owner check API, car owner count API, car owner name by number plate, car owner details for used car, car owner details for car loan, car owner details for insurance, car financer details API, car RC owner details API, car owner details JSON API, car owner details API price, RTO Sarthi car owner details API',
   },
   '/challan-api-india': {
-    title: `Challan API India: Check Challan by Vehicle Number | RTO Sarthi`,
+    title: `Challan API India from ₹1: Check by Vehicle No. | RTO Sarthi`,
     description:
-      'Challan API India for dealers, fleets & lenders: get pending and paid traffic challans by vehicle number with fine, offence, date & status as JSON.',
+      'Challan API India for dealers, fleets & lenders: pending & paid traffic challans by vehicle number with fine, offence & status as JSON. From ₹1 per check.',
     path: '/challan-api-india',
     keywords: 'challan API India, challan API, traffic challan API, vehicle challan API, challan details API, challan check API, pending challan API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
   },
   '/e-challan-api': {
-    title: `E-Challan API: E-Challan Status & New Challan Alerts | RTO Sarthi`,
+    title: `E-Challan API from ₹1: Challan Status & Alerts | RTO Sarthi`,
     description:
-      'E-challan API to check e-challan status by vehicle number: fine, offence, date, place & pending or paid status as JSON. Sample code for new challan alerts.',
+      'E-challan API to check e-challan status by vehicle number: fine, offence, date & status as JSON. Sample code for new challan alerts. From ₹1 per check.',
     path: '/e-challan-api',
     keywords: 'e-challan API, e challan API, echallan API, e-challan API India, e challan API India, e-challan status API, e-challan status check API, e-challan check by vehicle number API, e-challan details API, e-challan alert API, new challan alert API, camera challan API, online challan check API, e-challan API for fleet, e-challan API for car rental, e-challan API for apps, e-challan JSON API, e-challan API provider, e-challan API price, RTO Sarthi e-challan API',
   },

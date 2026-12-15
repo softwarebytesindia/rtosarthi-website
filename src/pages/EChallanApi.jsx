@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import ProductLanding from '../components/ProductLanding'
 import { IconBell, IconChart, IconClock, IconUsers, IconCar, IconCode, IconMapPin, IconDocument } from '../components/Icons'
 import { eChallanApiFaqs } from '../data/eChallanApi'
+import { CHALLAN_API_PRICE } from '../data/challanApi'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>
 const linkClass = 'font-semibold text-brand-800 hover:underline'
@@ -58,8 +59,8 @@ export default function EChallanApi() {
   return (
     <ProductLanding
       hero={{
-        title: 'E-Challan API — Check E-Challan Status & Get New Challan Alerts by Vehicle Number',
-        intro: 'The RTO Sarthi e-challan API checks the electronic traffic challans on any Indian vehicle number and returns each e-challan’s number, date and time, fine, offence, place, issuing authority and pending, paid or disposed status as JSON, so your app can show dues and alert owners about new challans.',
+        title: `E-Challan API — Check E-Challan Status & Get New Challan Alerts by Vehicle Number, from ${CHALLAN_API_PRICE}`,
+        intro: `The RTO Sarthi e-challan API checks the electronic traffic challans on any Indian vehicle number and returns each e-challan’s number, date and time, fine, offence, place, issuing authority and pending, paid or disposed status as JSON, so your app can show dues and alert owners about new challans. Pricing starts at ${CHALLAN_API_PRICE} per vehicle check.`,
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
@@ -198,17 +199,22 @@ export default function EChallanApi() {
         ],
       }}
       checklist={{
-        id: 'details',
-        label: 'E-challan details',
-        title: 'E-challan details by vehicle number',
+        id: 'pricing',
+        label: 'Pricing & details',
+        title: `E-challan API price: from ${CHALLAN_API_PRICE} per vehicle check`,
         description: 'Summary of dues plus every e-challan on the vehicle.',
-        listTitle: 'Details returned',
+        price: {
+          caption: 'Starts at',
+          amount: CHALLAN_API_PRICE,
+          text: 'per vehicle check. Your exact price depends on your monthly volume.',
+        },
+        listTitle: 'E-challan details returned',
         items: [
           'Pending e-challan count', 'Total pending amount', 'E-challan number', 'Date & time of offence',
           'Fine amount', 'Offence / violation', 'Place & state', 'Issuing authority',
           'Status: pending, paid or disposed', 'Paid & disposed history',
         ],
-        note: 'Details are returned wherever they are available on the e-challan record. Pricing depends on your number of vehicles and check frequency: contact us for a quote.',
+        note: 'Details are returned wherever they are available on the e-challan record.',
       }}
       audiences={{
         title: 'Who uses an e-challan API?',
@@ -233,7 +239,7 @@ export default function EChallanApi() {
         items: eChallanApiFaqs,
       }}
       cta={{
-        title: 'Get your e-challan API key',
+        title: `Get your e-challan API key, from ${CHALLAN_API_PRICE}`,
         text: 'Contact RTO Sarthi on call or WhatsApp with your number of vehicles for pricing and an API key, and catch every new e-challan early.',
       }}
     />

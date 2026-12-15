@@ -281,14 +281,14 @@ const PRODUCT_PAGES = {
     faqs: challanApiFaqs,
     alternateName: ['Traffic Challan API', 'Vehicle Challan Details API'],
     category: 'DeveloperApplication',
-    offer: null,
+    offer: { price: '1', description: 'Starting price per vehicle check' },
     features: [
       'Pending challan count and total amount by vehicle number as JSON',
       'Challan number, date and fine amount',
       'Offence, place, state and issuing authority',
       'Pending, paid and disposed status with challan history',
       'Cars, two-wheelers and commercial vehicles across India',
-      'Volume-based pricing',
+      'Pricing from ₹1 per vehicle check, based on volume',
     ],
   },
   [E_CHALLAN_API_PATH]: {
@@ -296,7 +296,7 @@ const PRODUCT_PAGES = {
     faqs: eChallanApiFaqs,
     alternateName: ['E-Challan Status API', 'E-Challan Alert API'],
     category: 'DeveloperApplication',
-    offer: null,
+    offer: { price: '1', description: 'Starting price per vehicle check' },
     features: [
       'E-challan status by vehicle number as JSON',
       'E-challan number, date and time, and fine amount',
@@ -304,7 +304,7 @@ const PRODUCT_PAGES = {
       'Pending, paid and disposed status',
       'Officer and camera e-challans',
       'Scheduled checks for new e-challan alerts',
-      'Volume-based pricing',
+      'Pricing from ₹1 per vehicle check, based on volume',
     ],
   },
   [DL_VERIFICATION_API_PATH]: {

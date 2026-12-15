@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import ProductLanding from '../components/ProductLanding'
 import { IconCar, IconWallet, IconShield, IconChart, IconBell, IconCode, IconMapPin, IconDocument } from '../components/Icons'
-import { challanApiFaqs } from '../data/challanApi'
+import { challanApiFaqs, CHALLAN_API_PRICE } from '../data/challanApi'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>
 const linkClass = 'font-semibold text-brand-800 hover:underline'
@@ -53,8 +53,8 @@ export default function ChallanApiIndia() {
   return (
     <ProductLanding
       hero={{
-        title: 'Challan API India — Check Pending & Paid E-Challans of Any Vehicle Number',
-        intro: 'The RTO Sarthi challan API returns the pending challan count and amount of any Indian vehicle number, with each challan’s number, date, fine, offence, place, issuing authority and paid or pending status, as JSON in seconds.',
+        title: `Challan API India — Check Pending & Paid E-Challans by Vehicle Number, from ${CHALLAN_API_PRICE}`,
+        intro: `The RTO Sarthi challan API returns the pending challan count and amount of any Indian vehicle number, with each challan’s number, date, fine, offence, place, issuing authority and paid or pending status, as JSON in seconds. Pricing starts at ${CHALLAN_API_PRICE} per vehicle check.`,
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
@@ -178,17 +178,22 @@ export default function ChallanApiIndia() {
         ],
       }]}
       checklist={{
-        id: 'details',
-        label: 'Challan details',
-        title: 'Challan details you get by vehicle number',
+        id: 'pricing',
+        label: 'Pricing & details',
+        title: `Challan API price: from ${CHALLAN_API_PRICE} per vehicle check`,
         description: 'Summary of dues plus the full challan list for the vehicle.',
-        listTitle: 'Details returned',
+        price: {
+          caption: 'Starts at',
+          amount: CHALLAN_API_PRICE,
+          text: 'per vehicle check. Your exact price depends on your monthly volume.',
+        },
+        listTitle: 'Challan details returned',
         items: [
           'Pending challan count', 'Total pending amount', 'Challan number', 'Challan date & time',
           'Fine amount', 'Offence / violation', 'Place & state', 'Issuing authority',
           'Status: pending, paid or disposed', 'Paid & disposed history',
         ],
-        note: 'Details are returned wherever they are available on the challan record. Pricing depends on your search volume: contact us for a quote.',
+        note: 'Details are returned wherever they are available on the challan record.',
       }}
       audiences={{
         title: 'Who uses a challan API in India?',
@@ -213,7 +218,7 @@ export default function ChallanApiIndia() {
         items: challanApiFaqs,
       }}
       cta={{
-        title: 'Get your challan API key for India',
+        title: `Get your challan API key for India, from ${CHALLAN_API_PRICE}`,
         text: 'Contact RTO Sarthi on call or WhatsApp with your monthly volume for pricing and an API key, and show pending and paid challans in your software.',
       }}
     />
