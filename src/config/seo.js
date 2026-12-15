@@ -185,9 +185,9 @@ export const PAGE_SEO = {
     keywords: 'challan API India, challan API, traffic challan API, vehicle challan API, challan details API, challan check API, pending challan API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
   },
   '/e-challan-api': {
-    title: `E-Challan API - Check E-Challan Status & New Challan Alerts by Vehicle Number | RTO Sarthi`,
+    title: `E-Challan API: E-Challan Status & New Challan Alerts | RTO Sarthi`,
     description:
-      'E-challan API: check e-challan status of any vehicle number - challan number, date & time, fine, offence, place, authority and pending, paid or disposed status as JSON. Build new e-challan alerts for fleets & apps.',
+      'E-challan API to check e-challan status by vehicle number: fine, offence, date, place & pending or paid status as JSON. Sample code for new challan alerts.',
     path: '/e-challan-api',
     keywords: 'e-challan API, e challan API, echallan API, e-challan API India, e challan API India, e-challan status API, e-challan status check API, e-challan check by vehicle number API, e-challan details API, e-challan alert API, new challan alert API, camera challan API, online challan check API, e-challan API for fleet, e-challan API for car rental, e-challan API for apps, e-challan JSON API, e-challan API provider, e-challan API price, RTO Sarthi e-challan API',
   },

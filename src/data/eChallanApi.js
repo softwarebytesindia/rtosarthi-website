@@ -18,8 +18,24 @@ export const eChallanApiFaqs = [
     a: 'Yes, by checking on a schedule. Your software sends your vehicle numbers to the API, for example once a day, compares the result with the last check and alerts you or the vehicle owner when a new e-challan number appears.',
   },
   {
+    q: 'How do I integrate the e-challan API?',
+    a: 'Contact RTO Sarthi for a quote and a private API key. You get an integration guide with the API address, authentication and exact fields. Your server sends the vehicle number, reads the JSON response and saves the e-challan numbers. Keep the API key on your server, never in a mobile app or web page.',
+  },
+  {
+    q: 'Which programming languages work with the e-challan API?',
+    a: 'Any language that can send a web request and read JSON, such as JavaScript (Node.js), PHP, Python, Java, C# or Go. The same API works for websites, Android and iOS app backends, ERP and fleet software.',
+  },
+  {
+    q: 'What should my app show when no e-challan is found?',
+    a: 'Show “no pending e-challan found” with the date and time of the check. A new e-challan can take time to appear on the record, so check again later and do not treat one result as permanent clearance.',
+  },
+  {
     q: 'Does the API show camera challans?',
     a: 'Yes. E-challans recorded against the vehicle number are returned whether they were issued by a traffic officer or generated from a traffic camera, wherever they are available on the e-challan record.',
+  },
+  {
+    q: 'What does disposed e-challan status mean?',
+    a: 'Disposed means the case is closed, for example after a decision by a court or the traffic authority. It is different from pending, where the fine is still due, and paid, where the payment is recorded.',
   },
   {
     q: 'Can I find out which driver got the e-challan?',

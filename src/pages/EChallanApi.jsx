@@ -40,6 +40,20 @@ const responseExample = `{
   }
 }`
 
+const alertExample = `// savedNumbers: e-challan numbers you stored from earlier checks
+function findNewEChallans(response, savedNumbers) {
+  if (!response.success) return []; // failed check: retry later, do not mark as clear
+
+  const saved = new Set(savedNumbers);
+  return response.data.challans.filter(
+    (challan) => challan.status === "PENDING" && !saved.has(challan.challanNo)
+  );
+}
+
+for (const c of findNewEChallans(response, savedNumbers)) {
+  console.log("New e-challan " + c.challanNo + ": Rs " + c.amount + ", " + c.offence);
+}`
+
 export default function EChallanApi() {
   return (
     <ProductLanding
@@ -53,7 +67,7 @@ export default function EChallanApi() {
       ]}
       overview={{
         label: 'E-challan status by API',
-        title: 'Camera challans arrive silently. Your software can catch them.',
+        title: 'E-challan API to check traffic challan status and catch new ones',
         description: 'For fleet, rental, mobility and vehicle owner apps.',
         paragraphs: [
           <>
@@ -72,8 +86,8 @@ export default function EChallanApi() {
             The API is for checking e-challans only. E-challans are paid through the official e-challan channels.
             Checking dues before buying or financing a vehicle? See the{' '}
             <Link to="/challan-api-india" className={linkClass}>challan API India</Link> page. Not a developer? Check
-            e-challan status in{' '}
-            <Link to="/vehicle-information-software" className={linkClass}>vehicle information software</Link>.
+            many vehicles on screen with{' '}
+            <Link to="/e-challan-check-software" className={linkClass}>e-challan check software</Link>.
           </>,
           <span className="text-sm">
             RTO Sarthi is an independent private software company. It is not the e-challan, Vahan or Parivahan portal
@@ -84,7 +98,7 @@ export default function EChallanApi() {
         ],
       }}
       steps={{
-        title: 'How to build e-challan alerts with the API',
+        title: 'How to integrate the e-challan API and build alerts',
         description: 'From API key to your first alert, usually the same day.',
         items: [
           { title: 'Get a quote & API key', description: 'Tell us how many vehicles you will check and how often. We share pricing and create a private API key.' },
@@ -94,17 +108,83 @@ export default function EChallanApi() {
       }}
       code={{
         label: 'Sample request & response',
-        title: 'E-challan status in the API response',
+        title: 'E-challan API sample request, JSON response and alert code',
         description: 'status shows whether each e-challan is pending, paid or disposed. challanDate includes the time, to match with trip or duty records.',
         blocks: [
           { label: 'Request', code: requestExample },
           { label: 'JSON response', code: responseExample },
+          { label: 'Find new e-challans in JavaScript', code: alertExample },
         ],
-        note: 'Sample data. Details are returned wherever they are available on the e-challan record. Your integration guide lists the exact fields.',
+        note: 'Sample data. Details are returned wherever they are available on the e-challan record. Your integration guide gives the API address, authentication and exact fields.',
       }}
+      tables={[
+        {
+          id: 'response-fields',
+          label: 'API reference',
+          title: 'E-challan API request and response fields',
+          description: 'Field names and types used in the sample above.',
+          columns: ['Field', 'Type', 'Description'],
+          rows: [
+            ['vehicleNumber', 'string', 'Request: the vehicle registration number to check, such as GJ01XT7731'],
+            ['success', 'boolean', 'Whether the check was completed'],
+            ['message', 'string', 'Readable result of the check'],
+            ['data.pendingCount', 'number', 'How many e-challans are pending'],
+            ['data.pendingAmount', 'number', 'Total pending fine in rupees'],
+            ['data.challans', 'array', 'All e-challans found, one object for each'],
+            ['challanNo', 'string', 'E-challan number. Use it as the unique key for alerts'],
+            ['challanDate', 'string', 'Date and time, such as 08-Dec-2026 07:54'],
+            ['amount', 'number', 'Fine of that e-challan in rupees'],
+            ['offence', 'string', 'Traffic violation, such as red light jumping'],
+            ['place', 'string', 'Location, city and state'],
+            ['authority', 'string', 'Traffic police unit or authority that issued it'],
+            ['status', 'string', 'PENDING, PAID or DISPOSED'],
+          ],
+        },
+        {
+          id: 'e-challan-status',
+          label: 'Status guide',
+          title: 'What pending, paid and disposed e-challan status mean',
+          description: 'What to show your user for each status.',
+          columns: ['Status', 'Meaning', 'What your software should do'],
+          rows: [
+            ['Pending', 'The fine is still due, or the case is not closed yet', 'Alert the owner and show the amount, offence, date and place'],
+            ['Paid', 'The fine is recorded as paid', 'Move it to history and stop reminders'],
+            ['Disposed', 'The case is closed, for example by a court or the traffic authority', 'Move it to history and stop reminders'],
+          ],
+          note: 'A payment made recently can take time to show on the record. Keep the payment receipt until the status changes.',
+        },
+        {
+          id: 'handle-results',
+          label: 'For developers',
+          title: 'E-challan check results your app should handle',
+          description: 'Plan for these cases before you go live, so users never see a wrong “all clear”.',
+          columns: ['Situation', 'What to do'],
+          rows: [
+            ['Pending e-challans found', 'Show the count and total first, then the list'],
+            ['No pending e-challan', 'Show “no pending e-challan found” with the date and time of the check'],
+            ['Wrong vehicle number', 'Check the format in your form and ask the user to correct it'],
+            ['Check failed or timed out', 'Try again later and keep the last result. Never show it as clear'],
+            ['Same e-challan seen again', 'Compare the e-challan number with saved ones, so you do not alert twice'],
+          ],
+        },
+        {
+          id: 'check-frequency',
+          label: 'Plan your usage',
+          title: 'How often should you check e-challans?',
+          description: 'Check often enough to act in time, without paying for checks you do not need.',
+          columns: ['Business', 'Suggested check'],
+          rows: [
+            ['Truck, cab & bus fleets', 'Once a day or once a week, based on how much the vehicles run'],
+            ['Car rental & self-drive', 'After each booking ends, and again a few days later for camera e-challans'],
+            ['Vehicle owner apps', 'When the user opens the vehicle, plus a weekly or monthly check'],
+            ['RTO agents', 'Before starting transfer, NOC or renewal work'],
+          ],
+          note: 'To estimate your volume, multiply vehicles by checks per month. For example, 100 vehicles checked weekly is about 430 checks a month. Share this number with us for a quote.',
+        },
+      ]}
       features={{
         label: 'Use cases',
-        title: 'What you can build with an e-challan API',
+        title: 'E-challan API use cases',
         description: 'Turn e-challans from a surprise into a notification.',
         items: [
           { icon: <IconBell />, variant: 'brand', title: 'New e-challan alerts', description: 'Notify vehicle owners in your app, by SMS or WhatsApp, as soon as a new e-challan shows up on their vehicle.' },
@@ -120,7 +200,7 @@ export default function EChallanApi() {
       checklist={{
         id: 'details',
         label: 'E-challan details',
-        title: 'E-challan details in every response',
+        title: 'E-challan details by vehicle number',
         description: 'Summary of dues plus every e-challan on the vehicle.',
         listTitle: 'Details returned',
         items: [
@@ -144,6 +224,7 @@ export default function EChallanApi() {
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
         { to: '/vehicle-document-expiry-reminder-software', label: 'Vehicle document expiry reminder software' },
         { to: '/vehicle-insurance-api', label: 'Vehicle insurance API' },
+        { to: '/driving-license-verification-api-india', label: 'Driving license verification API' },
         { to: '/vehicle-information-software', label: 'Vehicle information software' },
       ]}
       faq={{
@@ -152,7 +233,7 @@ export default function EChallanApi() {
         items: eChallanApiFaqs,
       }}
       cta={{
-        title: 'Check e-challan status and alert owners by API',
+        title: 'Get your e-challan API key',
         text: 'Contact RTO Sarthi on call or WhatsApp with your number of vehicles for pricing and an API key, and catch every new e-challan early.',
       }}
     />
