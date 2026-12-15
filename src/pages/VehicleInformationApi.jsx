@@ -125,6 +125,7 @@ export default function VehicleInformationApi() {
         { to: '/vehicle-details-api', label: 'Vehicle details API India' },
         { to: '/vehicle-make-and-model-api', label: 'Vehicle make and model API' },
         { to: '/vehicle-lookup-api', label: 'Vehicle lookup API' },
+        { to: '/challan-api-india', label: 'Challan API India' },
       ]}
       faq={{
         title: 'Vehicle information API — FAQ',

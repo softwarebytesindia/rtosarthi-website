@@ -30,6 +30,7 @@ import { rcFinancerApiFaqs, RC_FINANCER_API_PATH } from '../data/rcFinancerApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
 import { homeFaqs } from '../data/home'
+import { rcDownloadPdfFaqs, RC_DOWNLOAD_PDF_PATH } from '../data/rcDownloadPdf'
 import { rcDownloadFaqs, RC_DOWNLOAD_PATH } from '../data/rcDownload'
 import { dlDownloadFaqs, DL_DOWNLOAD_PATH } from '../data/dlDownload'
 import { freeDownloadFaqs, FREE_DOWNLOAD_PATH } from '../data/freeDownload'
@@ -501,6 +502,18 @@ const PRODUCT_PAGES = {
       'Bulk lookups with remaining searches in every response',
       'Vehicles from all states of India',
       'Pay only for successful lookups',
+    ],
+  },
+  [RC_DOWNLOAD_PDF_PATH]: {
+    name: 'RC Download PDF',
+    faqs: rcDownloadPdfFaqs,
+    alternateName: ['RC PDF Download', 'Vehicle RC PDF Download by Vehicle Number'],
+    offer: { price: '1.5', description: 'Price per vehicle search' },
+    features: [
+      'RC PDF in smart card style by vehicle number',
+      'Vehicle Particulars PDF from the same search',
+      'Free re-download from search history',
+      'Print or share on WhatsApp and email',
     ],
   },
   [RC_DOWNLOAD_PATH]: { name: 'RC Download Software', faqs: rcDownloadFaqs },

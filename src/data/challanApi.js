@@ -26,6 +26,18 @@ export const challanApiFaqs = [
     a: 'It covers e-challans recorded against the vehicle number from states and cities across India. A few city traffic police departments keep some challans on their own systems, and challans that exist only there may not appear in the response.',
   },
   {
+    q: 'How do I integrate the challan API in my software?',
+    a: 'Contact RTO Sarthi for a quote and a private API key. Your server sends the vehicle number to the API and reads the JSON response: pendingCount and pendingAmount for the summary, and the challans list for details. Keep the API key on your server, never in a mobile app or web page.',
+  },
+  {
+    q: 'What is the difference between the challan API and the e-challan API?',
+    a: 'Both return the same challan details by vehicle number. The challan API page explains checking dues before buying, financing or transferring a vehicle, and the e-challan API page explains alerts for newly issued e-challans. One enquiry covers both uses.',
+  },
+  {
+    q: 'If no pending challan is returned, is the vehicle clear?',
+    a: 'It means no pending challan was found on the available record at that time. A recent challan may not be recorded yet, and some city systems are separate. Before a high-value purchase or transfer, also confirm on the official e-challan portal.',
+  },
+  {
     q: 'What does the challan API cost?',
     a: 'Pricing depends on your monthly search volume. Contact RTO Sarthi on call or WhatsApp with your expected volume and use case, and we will share a quote.',
   },

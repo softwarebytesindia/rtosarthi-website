@@ -12,6 +12,7 @@ export function getWhatsappUrl(message = DEFAULT_WHATSAPP_MESSAGE, number = WHAT
 
 /** Pages whose WhatsApp leads go to a different number than WHATSAPP_NUMBER, keyed by route path. */
 export const WHATSAPP_PAGE_NUMBERS = {
+  '/rc-download-pdf': '917747052331',
   '/chassis-number-to-vehicle-api': '917747052331',
 }
 
@@ -63,6 +64,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/rc-verification-software': apiMsg('RC Verification Software'),
   '/e-challan-check-software': apiMsg('E-Challan Check Software'),
   '/driving-licence-verification-software': apiMsg('Driving Licence Verification Software'),
+  '/rc-download-pdf': apiMsg('RC Download PDF'),
   '/rc-download-software': apiMsg('RC Download Software'),
   '/driving-licence-download-software': apiMsg('Driving Licence Download Software'),
   '/puc-agent-software': apiMsg('PUC Agent Software'),

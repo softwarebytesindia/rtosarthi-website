@@ -178,9 +178,9 @@ export const PAGE_SEO = {
     keywords: 'car owner details API, car owner details API India, car owner name API, car owner details by number API, car owner details by registration number, car number owner details API, find car owner by number API, car owner verification API, car ownership verification API, car owner check API, car owner count API, car owner name by number plate, car owner details for used car, car owner details for car loan, car owner details for insurance, car financer details API, car RC owner details API, car owner details JSON API, car owner details API price, RTO Sarthi car owner details API',
   },
   '/challan-api-india': {
-    title: `Challan API India - Check Pending Challans & Fines by Vehicle Number | RTO Sarthi`,
+    title: `Challan API India: Check Challan by Vehicle Number | RTO Sarthi`,
     description:
-      'Challan API for India: get pending challan count & amount of any vehicle number, with each challan’s number, date, fine, offence, place, authority & paid status as JSON. For dealers, fleets & lenders.',
+      'Challan API India for dealers, fleets & lenders: get pending and paid traffic challans by vehicle number with fine, offence, date & status as JSON.',
     path: '/challan-api-india',
     keywords: 'challan API India, challan API, traffic challan API, vehicle challan API, challan details API, challan check API, pending challan API, challan by vehicle number API, vehicle number to challan API, RC to challan API, traffic fine API India, challan history API, challan API for fleet, challan API for used cars, challan API for NBFC, bulk challan check API, challan API provider India, challan API price, RTO Sarthi challan API',
   },
@@ -309,6 +309,13 @@ export const PAGE_SEO = {
       'Driving licence download software for RTO agents: enter DL number & date of birth and download licence details as PDF - name, status, validity, vehicle classes (COV), RTO & photo.',
     path: '/driving-licence-download-software',
     keywords: 'driving licence download software, driving license download software, DL download software, download driving licence by DL number, DL download, driving licence download, driving licence PDF download, DL details download, driving licence details by DL number, DL status check, driving licence validity check, DL download for RTO agents, driving licence software for RTO agents, duplicate DL details, DL download app, RTO Sarthi DL download',
+  },
+  '/rc-download-pdf': {
+    title: `RC Download PDF - Vehicle RC PDF by Vehicle Number at ₹1.5 | RTO Sarthi`,
+    description:
+      'RC download PDF by vehicle number at ₹1.5: get a smart card style vehicle RC PDF and Vehicle Particulars PDF for any state. Print, save or share on WhatsApp. For RTO agents, dealers and insurance agents.',
+    path: '/rc-download-pdf',
+    keywords: 'rc download pdf, RC PDF download, vehicle RC download PDF, RC download PDF by vehicle number, RC PDF by vehicle number, car RC download PDF, bike RC download PDF, RC book download PDF, RC card PDF download, RC copy PDF, smart card RC PDF, vehicle particulars PDF download, online RC PDF download, RTO Sarthi RC PDF',
   },
   '/rc-download-software': {
     title: `RC Download Software for RTO Agents - Download RC at ₹1.5 | RTO Sarthi`,

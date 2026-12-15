@@ -62,7 +62,7 @@ export default function ChallanApiIndia() {
       ]}
       overview={{
         label: 'E-challan details by API',
-        title: 'Know every challan on a vehicle before it becomes your problem',
+        title: 'Challan API for India: check traffic challans by vehicle number',
         description: 'For used vehicle dealers, fleets, lenders, insurers and mobility apps.',
         paragraphs: [
           <>
@@ -85,7 +85,9 @@ export default function ChallanApiIndia() {
             Need RC, insurance, PUC and fitness for the same vehicle? See the{' '}
             <Link to="/vehicle-information-api" className={linkClass}>vehicle information API</Link>. Not a
             developer? Check challan status in{' '}
-            <Link to="/vehicle-information-software" className={linkClass}>vehicle information software</Link>.
+            <Link to="/vehicle-information-software" className={linkClass}>vehicle information software</Link>, or check
+            many vehicles together with{' '}
+            <Link to="/e-challan-check-software" className={linkClass}>e-challan check software</Link>.
           </>,
           <span className="text-sm">
             RTO Sarthi is an independent private software company. It is not the e-challan, Vahan or Parivahan portal
@@ -96,7 +98,7 @@ export default function ChallanApiIndia() {
         ],
       }}
       steps={{
-        title: 'How the challan API works',
+        title: 'How to integrate the challan API',
         description: 'Live in your software, usually the same day.',
         items: [
           { title: 'Get a quote & API key', description: 'Tell us your monthly volume and use case. We share pricing and create a private API key.' },
@@ -106,7 +108,7 @@ export default function ChallanApiIndia() {
       }}
       code={{
         label: 'Sample request & response',
-        title: 'Challan details in the API response',
+        title: 'Challan API sample request and JSON response',
         description: 'pendingCount and pendingAmount give the summary. Each item in challans has the number, date, amount, offence, place, authority and status.',
         blocks: [
           { label: 'Request', code: requestExample },
@@ -114,9 +116,44 @@ export default function ChallanApiIndia() {
         ],
         note: 'Sample data. Details are returned wherever they are available on the challan record. Your integration guide lists the exact fields.',
       }}
-      features={{
+      tables={[
+        {
+          id: 'response-fields',
+          label: 'Field guide',
+          title: 'What each challan API field means',
+          description: 'Use the summary for a quick decision and the challan list for the details.',
+          columns: ['Field', 'What it contains', 'How to use it'],
+          rows: [
+            ['pendingCount', 'Number of pending challans on the vehicle', 'Show a clear or pending badge on the vehicle'],
+            ['pendingAmount', 'Total pending fine in rupees', 'Deduct dues from a purchase price or plan payment'],
+            ['challanNo', 'Challan number', 'Store it to spot new challans, and to find the challan on the official portal'],
+            ['challanDate', 'Date and time of the challan', 'Match it with ownership dates, trips or duty records'],
+            ['amount', 'Fine amount of that challan', 'Sort or group the dues'],
+            ['offence', 'Traffic violation recorded', 'Separate parking fines from serious offences'],
+            ['place', 'Location, city and state', 'See where the vehicle collects fines'],
+            ['authority', 'Traffic police or authority that issued it', 'Know whom to contact about the challan'],
+            ['status', 'Pending, paid or disposed', 'Act on pending ones and keep the rest as history'],
+          ],
+          note: 'Field names are from the sample response above. The integration guide you get with your API key lists the exact fields.',
+        },
+        {
+          id: 'api-vs-manual',
+          label: 'Compare',
+          title: 'Challan API vs checking challans manually',
+          description: 'Manual checks are fine for one car. An API makes sense when checks are part of your daily work.',
+          columns: ['Point', 'Manual check on a portal', 'Challan API'],
+          rows: [
+            ['Best for', 'A vehicle owner checking one or two vehicles', 'Businesses checking many vehicles'],
+            ['How it works', 'Someone opens the site and types each number', 'Your software sends the number automatically'],
+            ['Result', 'Read on screen and copied by hand', 'JSON saved straight to your system'],
+            ['New challans', 'Found only when someone checks again', 'Found by scheduled checks'],
+            ['Payment', 'Available on the official portal', 'Not included: pay on official channels'],
+          ],
+        },
+      ]}
+      features={[{
         label: 'Use cases',
-        title: 'What businesses do with a challan API',
+        title: 'Challan API use cases for Indian businesses',
         description: 'Find fines early, before they cost you a deal, a transfer or a court date.',
         items: [
           { icon: <IconCar />, variant: 'brand', title: 'Used vehicle purchase', description: 'See pending challans before you buy, and deduct the dues from the price or ask the seller to clear them.' },
@@ -128,11 +165,22 @@ export default function ChallanApiIndia() {
           { icon: <IconCode />, variant: 'brand', title: 'Simple JSON for developers', description: 'One request per vehicle number with a clear summary and challan list, plus help on WhatsApp.' },
           { icon: <IconMapPin />, variant: 'accent', title: 'All vehicle types, across India', description: 'Cars, two-wheelers, trucks, buses and autos, with challans from states and cities across India.' },
         ],
-      }}
+      }, {
+        id: 'choose-provider',
+        label: 'Before you buy',
+        title: 'How to choose a challan API provider in India',
+        description: 'Ask these questions to any provider, including us.',
+        items: [
+          { icon: <IconMapPin />, variant: 'brand', title: 'Which challans are covered?', description: 'Some city traffic police keep challans on their own systems. Test with vehicles from the states and cities you work in.' },
+          { icon: <IconDocument />, variant: 'accent', title: 'Is challan history included?', description: 'Some APIs give only unpaid challans. RTO Sarthi returns paid and disposed challans as well, where available.' },
+          { icon: <IconWallet />, variant: 'success', title: 'How are you charged?', description: 'Ask about price per search, monthly minimums and searches that fail. Share your volume to get our quote.' },
+          { icon: <IconCode />, variant: 'brand', title: 'Who helps with integration?', description: 'Check that you can reach a person when something breaks. RTO Sarthi supports developers on call and WhatsApp.' },
+        ],
+      }]}
       checklist={{
         id: 'details',
         label: 'Challan details',
-        title: 'Challan details in every response',
+        title: 'Challan details you get by vehicle number',
         description: 'Summary of dues plus the full challan list for the vehicle.',
         listTitle: 'Details returned',
         items: [
@@ -143,7 +191,7 @@ export default function ChallanApiIndia() {
         note: 'Details are returned wherever they are available on the challan record. Pricing depends on your search volume: contact us for a quote.',
       }}
       audiences={{
-        title: 'Who uses the challan API?',
+        title: 'Who uses a challan API in India?',
         description: 'Any business that is affected by fines on a vehicle.',
         items: [
           'Used car & bike dealers and marketplaces', 'Fleet, cab, truck & logistics operators', 'Vehicle loan & NBFC companies',
@@ -152,6 +200,7 @@ export default function ChallanApiIndia() {
       }}
       related={[
         { to: '/e-challan-api', label: 'E-challan API' },
+        { to: '/e-challan-check-software', label: 'E-challan check software' },
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
         { to: '/vehicle-insurance-api', label: 'Vehicle insurance API' },
@@ -164,7 +213,7 @@ export default function ChallanApiIndia() {
         items: challanApiFaqs,
       }}
       cta={{
-        title: 'Check challans of any vehicle number by API',
+        title: 'Get your challan API key for India',
         text: 'Contact RTO Sarthi on call or WhatsApp with your monthly volume for pricing and an API key, and show pending and paid challans in your software.',
       }}
     />

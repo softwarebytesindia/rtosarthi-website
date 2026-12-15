@@ -31,6 +31,7 @@ export const SOLUTION_GROUPS = [
       { to: '/vehicle-number-to-mobile-number-software', label: 'Vehicle Number to Mobile Number Software', desc: 'Search a vehicle number to open your client with their mobile number, vehicles & expiry dates, then call or WhatsApp' },
       { to: '/driving-licence-download-software', label: 'Driving Licence Download Software', desc: 'Download driving licence details by DL number & DOB as PDF: status, validity, COV, RTO & photo' },
       { to: '/rc-download-software', label: 'RC Download Software', desc: 'Download RC of any vehicle at just ₹1.5: smart card style RC PDF for RTO agents' },
+      { to: '/rc-download-pdf', label: 'RC Download PDF', desc: 'Get vehicle RC in PDF format by vehicle number at ₹1.5, ready to print or share on WhatsApp' },
       { to: '/driving-licence-verification-software', label: 'Driving Licence Verification Software', desc: 'Verify any driver’s license by DL number & DOB: name, photo, status, validity & vehicle classes' },
       { to: '/e-challan-check-software', label: 'E-Challan Check Software', desc: 'Bulk check challan status of multiple vehicles for transporters: pending amount, date, offence and place' },
       { to: '/rc-verification-software', label: 'RC Verification Software', desc: 'Verify RC of any vehicle at ₹1.5: owner, chassis, engine, HP & blacklist, plus bulk verification' },

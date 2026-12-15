@@ -49,6 +49,7 @@ export default function ProductLanding({
   video,
   steps,
   code,
+  tables,
   features,
   checklist,
   audiences,
@@ -119,6 +120,37 @@ export default function ProductLanding({
           ))}
           {code.note && <p className="text-sm text-slate-600">{code.note}</p>}
         </div>
+      </div>,
+    )
+  }
+
+  // Table sections: { id, title, columns, rows: [[cell, ...]], note }; first cell of a row is its header
+  for (const table of tables || []) {
+    blocks.push(
+      <div key={table.id} id={table.id}>
+        <SectionHeading label={table.label} title={table.title} description={table.description} />
+        <div className={cn(glassCard, 'mx-auto max-w-4xl overflow-x-auto')}>
+          <table className="w-full min-w-[34rem] text-left text-sm text-slate-700 sm:text-base">
+            <thead className="bg-brand-50 text-brand-950">
+              <tr>
+                {table.columns.map((c) => (
+                  <th key={c} scope="col" className="px-4 py-3 font-semibold">{c}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.rows.map(([head, ...cells]) => (
+                <tr key={head} className="border-t border-slate-200 align-top">
+                  <th scope="row" className="px-4 py-3 font-semibold text-slate-900">{head}</th>
+                  {cells.map((cell, i) => (
+                    <td key={i} className="px-4 py-3">{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {table.note && <p className="mx-auto mt-3 max-w-4xl text-sm text-slate-600">{table.note}</p>}
       </div>,
     )
   }
