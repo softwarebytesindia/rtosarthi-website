@@ -35,7 +35,7 @@ export const dlVerificationFaqs = [
   },
   {
     q: 'I need to verify licences inside my own app. Is there an API?',
-    a: 'Yes. Businesses that want verification inside their own app, website or onboarding system can use the RTO Sarthi DL verification API, which returns the same licence details as JSON.',
+    a: 'Yes. Businesses that want verification inside their own app, website or onboarding system can use the RTO Sarthi drivers license verification API, which returns the same licence details as JSON.',
   },
   {
     q: 'Is RTO Sarthi a government website?',

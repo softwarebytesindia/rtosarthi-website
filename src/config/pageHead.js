@@ -308,9 +308,9 @@ const PRODUCT_PAGES = {
     ],
   },
   [DL_VERIFICATION_API_PATH]: {
-    name: 'DL Verification API',
+    name: 'Drivers License Verification API',
     faqs: dlVerificationApiFaqs,
-    alternateName: ['Driving Licence Verification API', 'Driving License Verification API', 'DL Check API'],
+    alternateName: ['Driving Licence Verification API', 'Driving License Verification API', 'DL Verification API'],
     category: 'DeveloperApplication',
     offer: null,
     features: [

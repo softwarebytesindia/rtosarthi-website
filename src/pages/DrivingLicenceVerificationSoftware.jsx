@@ -40,7 +40,7 @@ export default function DrivingLicenceVerificationSoftware() {
             <Link to="/driving-licence-software" className={linkClass}>driving licence software</Link> for DL work
             and <Link to="/rc-verification-software" className={linkClass}>RC verification</Link> for vehicles.
             Need verification inside your own app? Use the{' '}
-            <Link to="/dl-verification-api" className={linkClass}>DL verification API</Link>.
+            <Link to="/dl-verification-api" className={linkClass}>drivers license verification API</Link>.
           </>,
           <span className="text-sm">
             RTO Sarthi is an independent private software company. It is not the Sarathi or Parivahan portal and is
@@ -94,7 +94,7 @@ export default function DrivingLicenceVerificationSoftware() {
       }}
       related={[
         { to: '/driving-licence-download-software', label: 'Driving licence download software' },
-        { to: '/dl-verification-api', label: 'DL verification API' },
+        { to: '/dl-verification-api', label: 'Drivers license verification API' },
         { to: '/driving-licence-software', label: 'Driving licence software' },
         { to: '/rc-verification-software', label: 'RC verification software' },
       ]}

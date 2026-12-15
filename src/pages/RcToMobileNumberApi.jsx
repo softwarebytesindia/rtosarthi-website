@@ -137,7 +137,7 @@ export default function RcToMobileNumberApi() {
       related={[
         { to: '/vehicle-rc-verification-api', label: 'Vehicle RC verification API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
-        { to: '/dl-verification-api', label: 'DL verification API' },
+        { to: '/dl-verification-api', label: 'Drivers license verification API' },
         { to: '/vahan-api', label: 'Vahan API' },
         { to: '/vehicle-number-to-mobile-number-software', label: 'Vehicle number to mobile number software' },
       ]}

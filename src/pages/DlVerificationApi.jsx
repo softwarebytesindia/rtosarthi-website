@@ -24,7 +24,7 @@ const responseExample = `{
     "NON_TRANSPORT_VALID_FROM": "22-04-2019",
     "NON_TRANSPORT_VALID_UPTO": "14-08-2032",
     "TRANSPORT_VALID_FROM": "10-01-2023",
-    "TRANSPORT_VALID_UPTO": "09-01-2026",
+    "TRANSPORT_VALID_UPTO": "09-01-2028",
     "ISSUING_RTO": "PUNE RTO, MAHARASHTRA",
     "COV_DETAILS": [
       { "COV": "MCWG", "ISSUE_DATE": "22-04-2019" },
@@ -36,29 +36,53 @@ const responseExample = `{
   }
 }`
 
+const checkExample = `// Dates in the sample response are DD-MM-YYYY
+const endOfDay = (date) => {
+  const [day, month, year] = date.split("-");
+  return new Date(year + "-" + month + "-" + day + "T23:59:59+05:30");
+};
+
+// Returns a list of problems. An empty list means all checks passed.
+function checkLicence(data, { vehicleClass, transport }) {
+  const problems = [];
+  const validUpto = transport
+    ? data.TRANSPORT_VALID_UPTO
+    : data.NON_TRANSPORT_VALID_UPTO;
+
+  if (data.STATUS !== "ACTIVE") problems.push("Licence is not active");
+  if (!validUpto || endOfDay(validUpto) < new Date())
+    problems.push("Validity is missing or over");
+  if (!(data.COV_DETAILS || []).some((c) => c.COV === vehicleClass))
+    problems.push("Vehicle class not on licence");
+
+  return problems;
+}
+
+checkLicence(response.data, { vehicleClass: "LMV-TR", transport: true });`
+
 export default function DlVerificationApi() {
   return (
     <ProductLanding
       hero={{
-        title: 'DL Verification API — Verify Driving Licence by DL Number',
-        intro: 'The RTO Sarthi DL verification API checks any Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds.',
+        title: 'Drivers License Verification API India — Verify Any Indian Driving Licence by DL Number & Date of Birth',
+        intro: 'The RTO Sarthi drivers license verification API checks an Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds.',
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
         { label: 'Talk to Us', href: '/contact' },
       ]}
       overview={{
-        label: 'Driving licence verification by API',
-        title: 'Verify every driver before they drive for you',
+        label: 'Driving licence verification API',
+        title: 'Drivers license verification API for driver onboarding and KYC',
         description: 'Name, status, validity and vehicle classes checked automatically in your software.',
         paragraphs: [
           <>
             Cab aggregators, delivery apps, logistics companies, vehicle rental businesses and insurers all collect
             driving licence copies. A photo of a DL can be old, expired, edited or belong to someone else.{' '}
-            {s('DL verification')} means checking the details against the licence record, not trusting the card.
+            {s('Driving licence verification')} means checking the details against the licence record, not trusting the card.
           </>,
           <>
-            The {s('RTO Sarthi DL verification API')} does that from the DL number and date of birth. Your software
+            The {s('RTO Sarthi drivers license verification API')} does that from the DL number and date of birth. Your software
             gets the holder’s name, father’s name, licence status, non-transport and transport validity, the{' '}
             {s('vehicle classes the driver is allowed to drive')}, issuing RTO, address and photo, ready to match with
             the driver’s KYC. It works for licences from {s('every state of India')}.
@@ -67,16 +91,21 @@ export default function DlVerificationApi() {
             Need to verify the vehicle as well? Use the{' '}
             <Link to="/vehicle-rc-verification-api" className={linkClass}>vehicle RC verification API</Link> or the{' '}
             <Link to="/vehicle-verification-api" className={linkClass}>vehicle verification API</Link> to onboard the
-            driver and the vehicle together.
+            driver and the vehicle together. Not a developer? Check licences on screen with{' '}
+            <Link to="/driving-licence-verification-software" className={linkClass}>
+              driving licence verification software
+            </Link>
+            .
           </>,
           <span className="text-sm">
             RTO Sarthi is an independent private software company. It is not the Sarathi or Parivahan portal and is
-            not affiliated with the Ministry of Road Transport and Highways or NIC.
+            not affiliated with the Ministry of Road Transport and Highways or NIC. Use of the API is subject to our{' '}
+            <Link to="/api-terms-of-use" className={linkClass}>API terms of use</Link>.
           </span>,
         ],
       }}
       steps={{
-        title: 'How the DL verification API works',
+        title: 'How the drivers license verification API works',
         description: 'Live in your software, usually the same day.',
         items: [
           { title: 'Get an API key', description: 'Contact us and tell us your monthly verification volume. We create a private API key for your business.' },
@@ -86,17 +115,66 @@ export default function DlVerificationApi() {
       }}
       code={{
         label: 'Sample request & response',
-        title: 'Driving licence details in the API response',
+        title: 'Driving licence verification API: sample request and JSON response',
         description: 'NAME, DOB and PHOTO to match the driver, STATUS and validity dates to check the licence, COV_DETAILS to check what they can drive.',
         blocks: [
           { label: 'Request', code: requestExample },
           { label: 'JSON response', code: responseExample },
+          { label: 'Example check in JavaScript', code: checkExample },
         ],
-        note: 'Sample data, shortened. Details are returned wherever they are available on the licence record.',
+        note: 'Sample data, shortened. Your integration guide lists the exact fields and values. Details are returned wherever they are available on the licence record.',
       }}
+      tables={[
+        {
+          id: 'what-to-check',
+          label: 'Checklist',
+          title: 'What to check before you approve a driver',
+          description: 'A licence that exists is not always the right licence. Check these five things.',
+          columns: ['Check', 'Compare in the response', 'If it does not match'],
+          rows: [
+            ['Right person', 'NAME, DOB and PHOTO with the driver’s KYC and selfie', 'Ask for another ID and review manually'],
+            ['Licence status', 'STATUS is active', 'Hold the driver until the licence is in order'],
+            ['Validity', 'Transport or non-transport validity, based on the job', 'Ask the driver to renew, then verify again'],
+            ['Vehicle class', 'COV_DETAILS includes the class for your vehicle', 'Do not assign that vehicle'],
+            ['Expiry ahead', 'Save the validity end date', 'Set a reminder and verify again before it ends'],
+          ],
+          note: 'The API gives you the details. The decision to approve or reject a driver stays with your team.',
+        },
+        {
+          id: 'vehicle-classes',
+          label: 'COV codes',
+          title: 'Vehicle classes on an Indian driving licence',
+          description: 'Common class of vehicle (COV) codes you will see in the API response.',
+          columns: ['COV code', 'Full form', 'Typical vehicles'],
+          rows: [
+            ['MCWOG', 'Motorcycle without gear', 'Scooters and mopeds'],
+            ['MCWG', 'Motorcycle with gear', 'Motorcycles, and scooters'],
+            ['LMV', 'Light motor vehicle', 'Cars, jeeps and small vans'],
+            ['LMV-TR', 'Light motor vehicle, transport', 'Taxis and light goods vehicles'],
+            ['HGMV', 'Heavy goods motor vehicle', 'Trucks and trailers'],
+            ['HPMV', 'Heavy passenger motor vehicle', 'Buses'],
+            ['TRANS', 'Transport vehicle', 'Commercial goods and passenger vehicles'],
+          ],
+          note: 'Codes can differ by state and by the age of the licence, and rules on which class covers a commercial vehicle can change. Confirm the current rule for your type of vehicle.',
+        },
+        {
+          id: 'dl-number-format',
+          label: 'DL number',
+          title: 'Driving licence number format in India',
+          description: 'Check the format in your form first, so typing mistakes do not become failed searches. Example: MH1220190012345.',
+          columns: ['Part', 'Example', 'Meaning'],
+          rows: [
+            ['First 2 letters', 'MH', 'State or union territory code'],
+            ['Next 2 digits', '12', 'RTO code'],
+            ['Next 4 digits', '2019', 'Year of issue'],
+            ['Last 7 digits', '0012345', 'Licence serial number'],
+          ],
+          note: 'This is the common 15-character format. Some older licences are printed in a different format, so let users submit those for review instead of blocking them.',
+        },
+      ]}
       features={{
         label: 'Use cases',
-        title: 'What you can do with a DL verification API',
+        title: 'Drivers license verification API use cases',
         description: 'Verify drivers from their licence number, for every kind of business.',
         items: [
           { icon: <IconUsers />, variant: 'brand', title: 'Driver onboarding', description: 'Verify every cab, auto, bike-taxi or delivery driver before they join your platform.' },
@@ -112,7 +190,7 @@ export default function DlVerificationApi() {
       checklist={{
         id: 'details',
         label: 'Licence details',
-        title: 'Driving licence details in every verification',
+        title: 'Driving licence details returned by the API',
         description: 'Everything you need to verify a driver from one DL number.',
         listTitle: 'DL details returned',
         items: [
@@ -123,7 +201,7 @@ export default function DlVerificationApi() {
         note: 'Details are returned wherever they are available on the licence record. Contact us for pricing based on your volume.',
       }}
       audiences={{
-        title: 'Who uses a DL verification API?',
+        title: 'Who uses a driving licence verification API?',
         description: 'Anyone who needs to trust a driver’s licence.',
         items: [
           'Cab & bike-taxi aggregators', 'Delivery & logistics companies', 'Self-drive car & bike rentals',
@@ -135,15 +213,16 @@ export default function DlVerificationApi() {
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
         { to: '/vehicle-insurance-api', label: 'Vehicle insurance API' },
         { to: '/vahan-api', label: 'Vahan API' },
+        { to: '/driving-licence-verification-software', label: 'Driving licence verification software' },
         { to: '/driving-licence-software', label: 'Driving licence software' },
       ]}
       faq={{
-        title: 'DL verification API — FAQ',
+        title: 'Drivers license verification API — FAQ',
         description: 'Licence details, validity, vehicle classes and pricing.',
         items: dlVerificationApiFaqs,
       }}
       cta={{
-        title: 'Verify driving licences by API',
+        title: 'Get your drivers license verification API key',
         text: 'Contact RTO Sarthi on call or WhatsApp for your API key and pricing, and verify any driving licence in seconds.',
       }}
     />
