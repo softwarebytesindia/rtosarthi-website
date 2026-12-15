@@ -25,6 +25,7 @@ import { carMakeModelApiFaqs, CAR_MAKE_MODEL_API_PATH } from '../data/carMakeMod
 import { carOwnerDetailsApiFaqs, CAR_OWNER_DETAILS_API_PATH } from '../data/carOwnerDetailsApi'
 import { challanApiFaqs, CHALLAN_API_PATH } from '../data/challanApi'
 import { eChallanApiFaqs, E_CHALLAN_API_PATH } from '../data/eChallanApi'
+import { eChallanSoftwareFaqs, E_CHALLAN_SOFTWARE_PATH } from '../data/eChallanSoftware'
 import { rcFinancerApiFaqs, RC_FINANCER_API_PATH } from '../data/rcFinancerApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
 import { motorcycleApiFaqs, MOTORCYCLE_API_PATH } from '../data/motorcycleApi'
@@ -574,6 +575,19 @@ const PRODUCT_PAGES = {
   [DL_VERIFICATION_PATH]: { name: 'Driving Licence Verification Software', faqs: dlVerificationFaqs },
   [VEHICLE_DETAILS_SOFTWARE_PATH]: { name: 'Vehicle Details Software', faqs: vehicleDetailsSoftwareFaqs },
   [VEHICLE_NUMBER_TO_MOBILE_PATH]: { name: 'Vehicle Number to Owner Mobile Number Software', faqs: vehicleNumberToMobileFaqs },
+  [E_CHALLAN_SOFTWARE_PATH]: {
+    name: 'E-Challan Check Software',
+    faqs: eChallanSoftwareFaqs,
+    alternateName: ['Bulk Challan Check Software', 'Challan Check Software for Transporters'],
+    offer: null,
+    features: [
+      'Bulk challan status check for multiple vehicle numbers',
+      'Pending challan count and total amount due',
+      'Challan number, date, fine, offence, place and issuing authority',
+      'Pending, paid and disposed status',
+      'E-challan API available for transport management systems',
+    ],
+  },
   [RC_TO_MOBILE_SOFTWARE_PATH]: {
     name: 'Vehicle RC to Mobile Number Software',
     faqs: rcToMobileSoftwareFaqs,

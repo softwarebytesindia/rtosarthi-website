@@ -366,6 +366,13 @@ export const PAGE_SEO = {
     path: '/driving-licence-verification-software',
     keywords: "driving licence verification software, driving license verification software, drivers license verification software, driver's license verification software, DL verification software, driver verification software, verify driving licence by DL number, driving licence verification online, driving license check, DL check by DL number, driving licence status check, DL validity check, fake driving licence check, driver background verification software, driving licence verification for fleet, driving licence verification for cab, driving licence verification for rental, DL verification for RTO agents, RTO Sarthi DL verification",
   },
+  '/e-challan-check-software': {
+    title: `E-Challan Check Software for Transporters - Bulk Challan Status Check | RTO Sarthi`,
+    description:
+      'E-challan check software for transporters: bulk search multiple vehicle numbers for challan status, pending amount, date, offence & place. Software for fleets, with e-challan API available.',
+    path: '/e-challan-check-software',
+    keywords: 'e-challan check software, e challan check software, echallan software, challan check software, bulk challan check, bulk e-challan check software, check challan of multiple vehicles, multiple vehicle challan check, challan software for transporters, e-challan software for transporters, fleet challan check software, truck challan check software, fleet challan management software, challan status software, pending challan check software, RTO Sarthi e-challan check software',
+  },
   '/rc-verification-software': {
     title: `RC Verification Software at ₹1.5 - Bulk RC Verification for RTO Agents | RTO Sarthi`,
     description:

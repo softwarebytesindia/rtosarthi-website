@@ -139,6 +139,7 @@ export default function EChallanApi() {
         ],
       }}
       related={[
+        { to: '/e-challan-check-software', label: 'E-challan check software' },
         { to: '/challan-api-india', label: 'Challan API India' },
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
         { to: '/vehicle-document-expiry-reminder-software', label: 'Vehicle document expiry reminder software' },
