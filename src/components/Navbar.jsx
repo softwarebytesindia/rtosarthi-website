@@ -26,7 +26,6 @@ const megaMenu = [
     items: [
       { label: 'Vehicle Information Software', to: '/vehicle-information-software' },
       { label: 'Vehicle Details Software', to: '/vehicle-details-software' },
-      { label: 'Vehicle Number to Mobile Number Software', to: '/vehicle-number-to-mobile-number-software' },
       { label: 'Vehicle RC to Mobile Number Software', to: '/vehicle-rc-to-mobile-number-software' },
       { label: 'RC Download Software', to: '/rc-download-software' },
       { label: 'RC Download PDF', to: '/rc-download-pdf' },
@@ -60,7 +59,7 @@ const megaMenu = [
       { label: 'Vehicle Details API India', to: '/vehicle-details-api' },
       { label: 'Vehicle RC Verification API', to: '/vehicle-rc-verification-api' },
       { label: 'Driving License Verification API', to: '/driving-license-verification-api-india' },
-      { label: 'RC to Mobile Number API', to: '/rc-to-mobile-number-api' },
+      { label: 'Vehicle RC to Mobile Number API', to: '/rc-to-mobile-number-api' },
       { label: 'Vehicle Verification API', to: '/vehicle-verification-api' },
       { label: 'Vehicle Fitness Details API', to: '/vehicle-fitness-details-api' },
       { label: 'Vehicle Insurance API', to: '/vehicle-insurance-api' },

@@ -9,7 +9,6 @@ import PucAgent from './pages/PucAgent'
 import RtoManagementSoftware from './pages/RtoManagementSoftware'
 import VehicleInformationSoftware from './pages/VehicleInformationSoftware'
 import VehicleDetailsSoftware from './pages/VehicleDetailsSoftware'
-import VehicleNumberToMobileSoftware from './pages/VehicleNumberToMobileSoftware'
 import VehicleRcToMobileNumberSoftware from './pages/VehicleRcToMobileNumberSoftware'
 import VehicleInformationApi from './pages/VehicleInformationApi'
 import VahanApi from './pages/VahanApi'
@@ -84,7 +83,7 @@ export default function AppRoutes() {
         <Route path="rto-management-software" element={<RtoManagementSoftware />} />
         <Route path="vehicle-information-software" element={<VehicleInformationSoftware />} />
         <Route path="vehicle-details-software" element={<VehicleDetailsSoftware />} />
-        <Route path="vehicle-number-to-mobile-number-software" element={<VehicleNumberToMobileSoftware />} />
+        <Route path="vehicle-number-to-mobile-number-software" element={<Navigate to="/vehicle-rc-to-mobile-number-software" replace />} />
         <Route path="vehicle-rc-to-mobile-number-software" element={<VehicleRcToMobileNumberSoftware />} />
         <Route path="vehicle-information-api" element={<VehicleInformationApi />} />
         <Route path="vahan-api" element={<VahanApi />} />
@@ -104,6 +103,8 @@ export default function AppRoutes() {
         <Route path="vehicle-to-hsrp-details-api" element={<VehicleToHsrpDetailsApi />} />
         <Route path="chassis-number-to-vehicle-api" element={<ChassisNumberToVehicleApi />} />
         <Route path="vehicle-registration-details-api" element={<VehicleRegistrationDetailsApi />} />
+        <Route path="dl-verification-api" element={<Navigate to="/driving-license-verification-api-india" replace />} />
+        <Route path="drivers-license-verification-api" element={<Navigate to="/driving-license-verification-api-india" replace />} />
         <Route path="api-for-vehicle-details" element={<Navigate to="/vehicle-details-api" replace />} />
         <Route path="vehicle-details-api" element={<VehicleDetailsApiIndia />} />
         <Route path="vehicle-data-api" element={<VehicleDataApi />} />

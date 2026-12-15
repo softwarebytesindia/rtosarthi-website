@@ -27,6 +27,7 @@ const slugToLabel = (slug) =>
 const LABELS = {
   'vehicle-details-api': 'Vehicle Details API India',
   'driving-license-verification-api-india': 'Driving License Verification API India',
+  'rc-to-mobile-number-api': 'Vehicle RC to Mobile Number API',
   contact: 'Contact Us',
 }
 

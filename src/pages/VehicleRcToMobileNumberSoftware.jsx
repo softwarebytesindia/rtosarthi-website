@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import ProductLanding from '../components/ProductLanding'
-import { IconSearch, IconPhone, IconWhatsApp, IconUsers, IconShield, IconCar, IconBell, IconDocument } from '../components/Icons'
+import { IconSearch, IconPhone, IconWhatsApp, IconUsers, IconShield, IconCar, IconBell, IconDocument, IconExcel } from '../components/Icons'
 import { rcToMobileSoftwareFaqs } from '../data/rcToMobileSoftware'
+import { LOOKUP_PRICE } from '../data/vehicleInfo'
 
 const s = (t) => <strong className="text-slate-700">{t}</strong>
 const linkClass = 'font-semibold text-brand-800 hover:underline'
@@ -10,7 +11,7 @@ export default function VehicleRcToMobileNumberSoftware() {
   return (
     <ProductLanding
       hero={{
-        title: 'Vehicle RC to Mobile Number Software — Owner Mobile Number with Full RC Details',
+        title: 'Vehicle RC to Mobile Number Software — Owner Mobile Number with Full RC Details by Vehicle Number',
         intro: 'Type a vehicle number in RTO Sarthi and get the complete RC details with the owner’s registered mobile number on one screen. Save the vehicle as a client in one click, then call, WhatsApp or send renewal reminders. For verified RTO agents, insurance agents, dealers and financers.',
       }}
       buttons={[
@@ -19,7 +20,7 @@ export default function VehicleRcToMobileNumberSoftware() {
       ]}
       overview={{
         label: 'RC to mobile number',
-        title: 'Full RC details and the owner’s mobile number in one search',
+        title: 'Vehicle number to owner mobile number in one search',
         description: 'No second portal, no asking the customer again.',
         paragraphs: [
           <>
@@ -42,12 +43,13 @@ export default function VehicleRcToMobileNumberSoftware() {
             {s('For verified businesses only.')} The mobile number search is turned on after business KYC with your
             GST or business proof, for lawful use with your own customers. Spam, telemarketing, harassment and resale
             of data are not allowed. Building your own app? Use the{' '}
-            <Link to="/rc-to-mobile-number-api" className={linkClass}>RC to mobile number API</Link>. To find clients
-            you have already saved, see{' '}
-            <Link to="/vehicle-number-to-mobile-number-software" className={linkClass}>
-              vehicle number to mobile number software
-            </Link>
-            .
+            <Link to="/rc-to-mobile-number-api" className={linkClass}>vehicle RC to mobile number API</Link>.
+          </>,
+          <>
+            {s('Already have the client?')} You do not need a new search. Type the vehicle number, owner name or
+            mobile number and RTO Sarthi opens your saved client with their number, all their vehicles and every
+            expiry date. Manage the full relationship with{' '}
+            <Link to="/rto-agent-crm-software" className={linkClass}>RTO agent CRM software</Link>.
           </>,
           <span className="text-sm">
             The mobile number is shown wherever it is available on the vehicle record. RTO Sarthi is an independent
@@ -65,9 +67,39 @@ export default function VehicleRcToMobileNumberSoftware() {
           { title: 'Save, call or remind', description: 'Save the vehicle as a client in one click, call or WhatsApp the owner, and get automatic expiry reminders.' },
         ],
       }}
+      tables={[
+        {
+          id: 'two-ways',
+          label: 'Two ways to search',
+          title: 'New vehicle or saved client: which search do you need?',
+          description: 'Both start with a vehicle number in the same software.',
+          columns: ['Point', 'New vehicle (RC search)', 'Your saved client'],
+          rows: [
+            ['Use it when', 'The vehicle is not in your records yet', 'You have handled this vehicle before'],
+            ['What you see', 'RC details with the registered mobile number, where available', 'The mobile number you saved, all their vehicles, dates and pending balance'],
+            ['Search by', 'Vehicle number', 'Vehicle number, mobile number or owner name'],
+            ['Who can use it', 'Verified businesses, after KYC', 'Every RTO Sarthi user, for their own clients'],
+            ['Next step', 'Save as a client in one click', 'Call, WhatsApp or send a reminder'],
+          ],
+        },
+        {
+          id: 'allowed-use',
+          label: 'Responsible use',
+          title: 'What you can and cannot use the mobile number for',
+          description: 'A mobile number is personal data. These rules protect the owner and your business.',
+          columns: ['Allowed', 'Not allowed'],
+          rows: [
+            ['Confirm your customer is the registered owner', 'Find a stranger’s number from their number plate'],
+            ['Contact your own customer about their vehicle work', 'Spam calls or bulk promotional messages'],
+            ['Check ownership before a loan, policy or purchase', 'Harassment, threats or recovery pressure'],
+            ['Update your own customer’s old number, after asking them', 'Selling or sharing the data with others'],
+          ],
+          note: 'Searches are logged on your account. Misuse leads to account closure.',
+        },
+      ]}
       features={{
         label: 'Features',
-        title: 'More than a mobile number',
+        title: 'RC to mobile number software features',
         description: 'The RC search, the owner contact and your RTO work in one software.',
         items: [
           { icon: <IconSearch />, variant: 'brand', title: 'Search by RC number', description: 'Enter any vehicle number from any state and get the RC details in seconds.' },
@@ -77,13 +109,15 @@ export default function VehicleRcToMobileNumberSoftware() {
           { icon: <IconWhatsApp />, variant: 'whatsapp', title: 'Call or WhatsApp', description: 'Reach the owner in one tap from the result, on phone or PC.' },
           { icon: <IconBell />, variant: 'accent', title: 'Automatic reminders', description: 'WhatsApp reminders before insurance, tax, fitness, permit or PUC expiry.' },
           { icon: <IconCar />, variant: 'success', title: 'Ownership check', description: 'Confirm the person in front of you is the registered owner before a loan, policy or purchase.' },
+          { icon: <IconExcel />, variant: 'brand', title: 'Excel import', description: 'Bring your existing register of vehicle numbers, owners and mobile numbers in one upload.' },
+          { icon: <IconUsers />, variant: 'accent', title: 'Staff logins', description: 'Staff find clients on their own login, with limited access that you control.' },
           { icon: <IconShield />, variant: 'brand', title: 'Verified access only', description: 'Turned on only for KYC-verified businesses, with every search logged on your account.' },
         ],
       }}
       checklist={{
         id: 'details',
         label: 'What you get',
-        title: 'Details shown for every vehicle number',
+        title: 'RC details with mobile number: what you get',
         description: 'Everything on one screen, ready to save.',
         listTitle: 'Details shown',
         items: [
@@ -91,7 +125,7 @@ export default function VehicleRcToMobileNumberSoftware() {
           'Maker & model', 'Vehicle class & fuel', 'Chassis number', 'Engine number',
           'Registration date & RTO', 'Financer', 'Insurance company & validity', 'Fitness, tax & PUC validity',
         ],
-        note: 'Details are shown wherever they are available on the vehicle record. Available only to verified businesses after KYC. Contact us for pricing based on your monthly searches.',
+        note: `Details are shown wherever they are available on the vehicle record. Available only to verified businesses after KYC. Contact us for pricing based on your monthly searches. RC search without the mobile number starts at ${LOOKUP_PRICE} per vehicle.`,
       }}
       audiences={{
         title: 'Who uses vehicle RC to mobile number software?',
@@ -102,8 +136,9 @@ export default function VehicleRcToMobileNumberSoftware() {
         ],
       }}
       related={[
-        { to: '/rc-to-mobile-number-api', label: 'RC to mobile number API' },
-        { to: '/vehicle-number-to-mobile-number-software', label: 'Vehicle number to mobile number software' },
+        { to: '/rc-to-mobile-number-api', label: 'Vehicle RC to mobile number API' },
+        { to: '/rto-agent-crm-software', label: 'RTO agent CRM software' },
+        { to: '/vehicle-document-expiry-reminder-software', label: 'Expiry reminder software' },
         { to: '/vehicle-details-software', label: 'Vehicle details software' },
         { to: '/rc-verification-software', label: 'RC verification software' },
       ]}

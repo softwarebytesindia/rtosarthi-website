@@ -22,6 +22,26 @@ export const rcToMobileSoftwareFaqs = [
     a: 'No. The mobile number is shown wherever it is available on the vehicle record. When it is not available you still get the rest of the RC details, so the search is never wasted.',
   },
   {
+    q: 'Can I find the mobile number of any vehicle owner?',
+    a: 'Not as a private person, and not without a lawful reason. The registered mobile number is personal data. The search is only for KYC-verified businesses working with their own customers, and every search is logged on the account.',
+  },
+  {
+    q: 'Can I search my saved clients by mobile number or name?',
+    a: 'Yes. For clients already in your RTO Sarthi account, search by vehicle number, mobile number or owner name. The client opens with all their vehicles, expiry dates and pending balance.',
+  },
+  {
+    q: 'Can I import my vehicle and mobile number register from Excel?',
+    a: 'Yes. Upload your Excel register and each vehicle number is linked to its owner name and mobile number. Expiry reminders start from the dates in your sheet.',
+  },
+  {
+    q: 'Can other users see my clients’ mobile numbers?',
+    a: 'No. Your client records are visible only to your account and the staff you give access to.',
+  },
+  {
+    q: 'What is the difference between the software and the API?',
+    a: 'With the software you search on screen, with no coding. The vehicle RC to mobile number API sends the same kind of details to your own app, CRM or loan system as JSON. Both need business KYC, and the API is only for GST-registered businesses.',
+  },
+  {
     q: 'Can I save the vehicle and get expiry reminders?',
     a: 'Yes. Save the searched vehicle as a client in one click. Owner, mobile number, model and validity dates are filled automatically, and RTO Sarthi can send WhatsApp reminders before tax, fitness, permit, PUC or insurance expires.',
   },

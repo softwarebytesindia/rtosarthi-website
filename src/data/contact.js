@@ -35,7 +35,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/vehicle-rc-with-financer-details-api': apiMsg('Vehicle RC with Financer Details API'),
   '/vehicle-verification-api': apiMsg('Vehicle Verification API'),
   '/driving-license-verification-api-india': apiMsg('Driving License Verification API'),
-  '/rc-to-mobile-number-api': apiMsg('RC to Mobile Number API'),
+  '/rc-to-mobile-number-api': apiMsg('Vehicle RC to Mobile Number API'),
   '/rc-to-chassis-number-api': apiMsg('RC to Chassis Number API'),
   '/rc-to-registration-date-api': apiMsg('RC to Registration Date API'),
   '/vehicle-puc-details-api': apiMsg('Vehicle PUC Details API'),
@@ -57,7 +57,6 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/api-terms-of-use': apiMsg('your Vehicle APIs'),
 
   // Software
-  '/vehicle-number-to-mobile-number-software': apiMsg('Vehicle Number to Mobile Number Software'),
   '/vehicle-rc-to-mobile-number-software': apiMsg('Vehicle RC to Mobile Number Software'),
   '/vehicle-information-software': apiMsg('Vehicle Information Software'),
   '/vehicle-details-software': apiMsg('Vehicle Details Software'),

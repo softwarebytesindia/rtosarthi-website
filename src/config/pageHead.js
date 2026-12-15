@@ -40,7 +40,6 @@ import { expiryReminderFaqs, EXPIRY_REMINDER_PATH } from '../data/expiryReminder
 import { rcVerificationFaqs, RC_VERIFICATION_PATH } from '../data/rcVerification'
 import { dlVerificationFaqs, DL_VERIFICATION_PATH } from '../data/dlVerification'
 import { vehicleDetailsSoftwareFaqs, VEHICLE_DETAILS_SOFTWARE_PATH } from '../data/vehicleDetailsSoftware'
-import { vehicleNumberToMobileFaqs, VEHICLE_NUMBER_TO_MOBILE_PATH } from '../data/vehicleNumberToMobile'
 import { rcToMobileSoftwareFaqs, RC_TO_MOBILE_SOFTWARE_PATH } from '../data/rcToMobileSoftware'
 import { nationalPermitFaqs, NATIONAL_PERMIT_PATH } from '../data/nationalPermit'
 import { drivingLicenceFaqs, DRIVING_LICENCE_PATH } from '../data/drivingLicence'
@@ -263,9 +262,9 @@ const PRODUCT_PAGES = {
     ],
   },
   [RC_TO_MOBILE_API_PATH]: {
-    name: 'RC to Mobile Number API',
+    name: 'Vehicle RC to Mobile Number API',
     faqs: rcToMobileApiFaqs,
-    alternateName: ['RC Owner Details API', 'Vehicle Owner Details API', 'Vehicle Number to Mobile Number API'],
+    alternateName: ['RC to Mobile Number API', 'RC Owner Details API', 'Vehicle Owner Details API', 'Vehicle Number to Mobile Number API'],
     category: 'DeveloperApplication',
     offer: null,
     features: [
@@ -587,7 +586,6 @@ const PRODUCT_PAGES = {
   [RC_VERIFICATION_PATH]: { name: 'RC Verification Software', faqs: rcVerificationFaqs },
   [DL_VERIFICATION_PATH]: { name: 'Driving Licence Verification Software', faqs: dlVerificationFaqs },
   [VEHICLE_DETAILS_SOFTWARE_PATH]: { name: 'Vehicle Details Software', faqs: vehicleDetailsSoftwareFaqs },
-  [VEHICLE_NUMBER_TO_MOBILE_PATH]: { name: 'Vehicle Number to Owner Mobile Number Software', faqs: vehicleNumberToMobileFaqs },
   [E_CHALLAN_SOFTWARE_PATH]: {
     name: 'E-Challan Check Software',
     faqs: eChallanSoftwareFaqs,
@@ -604,7 +602,7 @@ const PRODUCT_PAGES = {
   [RC_TO_MOBILE_SOFTWARE_PATH]: {
     name: 'Vehicle RC to Mobile Number Software',
     faqs: rcToMobileSoftwareFaqs,
-    alternateName: ['RC to Mobile Number Software', 'RC Owner Mobile Number Software'],
+    alternateName: ['RC to Mobile Number Software', 'Vehicle Number to Mobile Number Software'],
     offer: null,
     features: [
       'Full RC details with the owner’s registered mobile number by vehicle number',

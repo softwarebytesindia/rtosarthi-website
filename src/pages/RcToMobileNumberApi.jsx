@@ -30,12 +30,30 @@ const responseExample = `{
   }
 }`
 
+const matchExample = `const last10 = (mobile) => String(mobile || "").replace(/\\D/g, "").slice(-10);
+const clean = (name) => String(name || "").toUpperCase().replace(/[^A-Z]/g, "");
+
+// Compare what your customer told you with the vehicle record
+function matchOwner(record, customer) {
+  const onRecord = last10(record.MOBILE_NO);
+
+  return {
+    name: clean(record.OWNER_NAME) === clean(customer.name) ? "MATCH" : "REVIEW",
+    mobile:
+      onRecord.length !== 10 ? "NOT_AVAILABLE"
+      : onRecord === last10(customer.mobile) ? "MATCH"
+      : "REVIEW",
+  };
+}
+
+matchOwner(response.data, { name: "Suresh Patil", mobile: "+91 98XXXXXX45" });`
+
 export default function RcToMobileNumberApi() {
   return (
     <ProductLanding
       hero={{
-        title: 'RC to Mobile Number API — Vehicle Owner Details for Verified Businesses',
-        intro: 'The RTO Sarthi RC to mobile number API returns the owner name, registered mobile number and vehicle details of an Indian vehicle number as JSON. Available only to GST-registered companies after business KYC, for lawful verification and customer contact.',
+        title: 'Vehicle RC to Mobile Number API — Owner Name & Registered Mobile Number by Vehicle Number, for Verified Businesses',
+        intro: 'The RTO Sarthi vehicle RC to mobile number API returns the owner name, registered mobile number and vehicle details of an Indian vehicle number as JSON. Available only to GST-registered companies after business KYC, for lawful verification and customer contact.',
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
@@ -43,7 +61,7 @@ export default function RcToMobileNumberApi() {
       ]}
       overview={{
         label: 'Vehicle owner details by API',
-        title: 'Reach and verify the right vehicle owner',
+        title: 'Vehicle RC to mobile number API for owner verification',
         description: 'For loan, insurance, dealer and fleet businesses. Not for individuals.',
         paragraphs: [
           <>
@@ -65,10 +83,10 @@ export default function RcToMobileNumberApi() {
           </>,
           <>
             Need RC details without the mobile number? Use the{' '}
-            <Link to="/vehicle-rc-verification-api" className={linkClass}>vehicle RC verification API</Link>. To find
-            your own clients by vehicle number inside RTO Sarthi, see{' '}
-            <Link to="/vehicle-number-to-mobile-number-software" className={linkClass}>
-              vehicle number to mobile number software
+            <Link to="/vehicle-rc-verification-api" className={linkClass}>vehicle RC verification API</Link>. Not a
+            developer? Verified businesses can search on screen with{' '}
+            <Link to="/vehicle-rc-to-mobile-number-software" className={linkClass}>
+              vehicle RC to mobile number software
             </Link>
             .
           </>,
@@ -80,7 +98,7 @@ export default function RcToMobileNumberApi() {
         ],
       }}
       steps={{
-        title: 'How to get the RC to mobile number API',
+        title: 'How to get the vehicle RC to mobile number API',
         description: 'Business KYC first, then live in your software.',
         items: [
           { title: 'Complete business KYC', description: 'Share your GST certificate, company details, authorised signatory KYC and how you will use the data.' },
@@ -90,17 +108,64 @@ export default function RcToMobileNumberApi() {
       }}
       code={{
         label: 'Sample request & response',
-        title: 'Owner details in the API response',
+        title: 'RC to mobile number API: sample request and JSON response',
         description: 'OWNER_NAME and MOBILE_NO to verify and reach the owner, with STATUS, model, chassis and engine number.',
         blocks: [
           { label: 'Request', code: requestExample },
           { label: 'JSON response', code: responseExample },
+          { label: 'Match the owner in JavaScript', code: matchExample },
         ],
-        note: 'Sample data, shortened. The mobile number is masked in this sample. Details are returned wherever they are available on the vehicle record.',
+        note: 'Sample data, shortened. Your integration guide gives the API address, authentication and exact fields. The mobile number is masked in this sample. Details are returned wherever they are available on the vehicle record.',
       }}
+      tables={[
+        {
+          id: 'response-fields',
+          label: 'API reference',
+          title: 'RC to mobile number API response fields',
+          description: 'The main fields and how businesses use them.',
+          columns: ['Field', 'What it contains', 'How to use it'],
+          rows: [
+            ['OWNER_NAME', 'Registered owner', 'Match with your customer’s KYC name'],
+            ['MOBILE_NO', 'Registered mobile number, where available', 'Match with the number your customer gave you'],
+            ['OWNER_SERIAL_NO', 'First, second or later owner', 'Check the ownership history a seller claims'],
+            ['STATUS', 'Registration status', 'Stop if the registration is not active'],
+            ['REGISTERED_AT', 'Registering RTO and state', 'Check against the address and documents'],
+            ['MAKER_DESC, MAKER_MODEL', 'Maker and model', 'Match with the vehicle in front of you'],
+            ['CHASI_NO, ENG_NO', 'Chassis and engine number', 'Match with the RC and the physical vehicle'],
+            ['REGN_DT', 'Registration date', 'Confirm the age of the vehicle'],
+          ],
+        },
+        {
+          id: 'handle-results',
+          label: 'For developers',
+          title: 'What to do with each owner match result',
+          description: 'A mismatch is a reason to check, not proof of fraud.',
+          columns: ['Result', 'Common reason', 'What to do'],
+          rows: [
+            ['Name and mobile match', 'Customer is likely the registered owner', 'Continue with your normal checks and OTP'],
+            ['Mobile is different', 'Owner changed number and did not update the RC', 'Verify by OTP and ask for the RC and ID'],
+            ['Mobile not available', 'No number on the vehicle record', 'Use the number from your customer and verify by OTP'],
+            ['Name is different', 'Vehicle sold but not transferred, or a family or company vehicle', 'Ask for transfer papers or an authority letter'],
+          ],
+        },
+        {
+          id: 'api-comparison',
+          label: 'Compare',
+          title: 'RC to mobile number API vs RC verification API',
+          description: 'Choose the one with only the data you need.',
+          columns: ['Point', 'RC to mobile number API', 'RC verification API'],
+          rows: [
+            ['Main use', 'Match the owner and their mobile number', 'Check the vehicle and its registration'],
+            ['Registered mobile number', 'Yes, where available', 'No'],
+            ['Who can buy', 'GST-registered businesses, after KYC and use review', 'Businesses that need RC checks'],
+            ['Price', 'Quote based on your volume', 'From ₹1.5 per verification'],
+          ],
+          note: 'If you do not need the mobile number, use the RC verification API. Collecting less personal data means less risk for your business.',
+        },
+      ]}
       features={{
         label: 'Use cases',
-        title: 'What businesses use the RC to mobile number API for',
+        title: 'Vehicle RC to mobile number API use cases',
         description: 'Lawful verification and customer contact, for registered businesses.',
         items: [
           { icon: <IconWallet />, variant: 'brand', title: 'Vehicle loans & NBFCs', description: 'Confirm the applicant is the registered owner and that the mobile number matches before you disburse.' },
@@ -116,7 +181,7 @@ export default function RcToMobileNumberApi() {
       checklist={{
         id: 'details',
         label: 'Owner details',
-        title: 'Vehicle owner details in every response',
+        title: 'Vehicle owner details by vehicle number',
         description: 'Everything you need to verify and reach the owner from one vehicle number.',
         listTitle: 'Details returned',
         items: [
@@ -127,7 +192,7 @@ export default function RcToMobileNumberApi() {
         note: 'Details are returned wherever they are available on the vehicle record. Available only to GST-registered businesses. Contact us for pricing based on your volume.',
       }}
       audiences={{
-        title: 'Who can use the RC to mobile number API?',
+        title: 'Who can use the vehicle RC to mobile number API?',
         description: 'Registered businesses with a valid GST number. Not sold to individuals.',
         items: [
           'Vehicle loan & NBFC companies', 'Motor insurance companies & brokers', 'Used car dealers & marketplaces',
@@ -139,15 +204,15 @@ export default function RcToMobileNumberApi() {
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
         { to: '/driving-license-verification-api-india', label: 'Driving license verification API' },
         { to: '/vahan-api', label: 'Vahan API' },
-        { to: '/vehicle-number-to-mobile-number-software', label: 'Vehicle number to mobile number software' },
+        { to: '/vehicle-rc-to-mobile-number-software', label: 'Vehicle RC to mobile number software' },
       ]}
       faq={{
-        title: 'RC to mobile number API — FAQ',
+        title: 'Vehicle RC to mobile number API — FAQ',
         description: 'Who can buy it, KYC, allowed use, details and pricing.',
         items: rcToMobileApiFaqs,
       }}
       cta={{
-        title: 'Get the RC to mobile number API for your business',
+        title: 'Get the vehicle RC to mobile number API for your business',
         text: 'Contact RTO Sarthi on call or WhatsApp with your GST details to start business KYC and get your API key.',
       }}
     />
