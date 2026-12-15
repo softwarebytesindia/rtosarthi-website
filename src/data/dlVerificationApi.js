@@ -1,4 +1,4 @@
-export const DL_VERIFICATION_API_PATH = '/dl-verification-api'
+export const DL_VERIFICATION_API_PATH = '/drivers-license-verification-api'
 
 export const dlVerificationApiFaqs = [
   {

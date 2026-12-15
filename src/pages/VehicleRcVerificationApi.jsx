@@ -136,7 +136,7 @@ export default function VehicleRcVerificationApi() {
         { to: '/vehicle-lookup-api', label: 'Vehicle lookup API' },
         { to: '/vahan-api', label: 'Vahan API' },
         { to: '/rc-verification-software', label: 'RC verification software' },
-        { to: '/dl-verification-api', label: 'Drivers license verification API' },
+        { to: '/drivers-license-verification-api', label: 'Drivers license verification API' },
       ]}
       faq={{
         title: 'Vehicle RC verification API — FAQ',

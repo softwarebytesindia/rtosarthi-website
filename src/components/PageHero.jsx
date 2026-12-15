@@ -26,7 +26,7 @@ const slugToLabel = (slug) =>
 // Custom labels for slugs that need a different display name
 const LABELS = {
   'vehicle-details-api': 'Vehicle Details API India',
-  'dl-verification-api': 'Drivers License Verification API',
+  'drivers-license-verification-api': 'Drivers License Verification API',
   contact: 'Contact Us',
 }
 

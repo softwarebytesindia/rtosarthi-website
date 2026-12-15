@@ -65,7 +65,7 @@ export default function DlVerificationApi() {
     <ProductLanding
       hero={{
         title: 'Drivers License Verification API India — Verify Any Indian Driving Licence by DL Number & Date of Birth',
-        intro: 'The RTO Sarthi drivers license verification API checks an Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds.',
+        intro: 'The RTO Sarthi drivers license verification API checks an Indian driving licence from its DL number and date of birth, and returns holder name, father’s name, licence status, validity, vehicle classes (COV), issuing RTO, address and photo as JSON in seconds. It is also called a DL verification API or driving licence verification API.',
       }}
       buttons={[
         { label: 'Get API Key', href: '/contact' },
