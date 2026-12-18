@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero'
 import FeatureIcon from '../components/FeatureIcon'
 import Button from '../components/Button'
 import TestimonialCard from '../components/TestimonialCard'
+import { pucAgentFaqs } from "../data/pucAgentFaqs";
 import { IconExcel, IconWhatsApp, IconUpload, IconChart, IconCar } from '../components/Icons'
 import {
   container,
@@ -161,6 +162,29 @@ export default function PucAgent() {
           </div>
         </div>
       </section>
+
+<section className={cn(section, sectionMuted)} id="faq">
+  <div className={container}>
+    <SectionHeading
+      label="FAQ"
+      title="PUC agent software for PUC centers — FAQ"
+      description="Answers about PUC records, WhatsApp renewal reminders, Excel upload and certificate PDF reading."
+    />
+    <div className="mx-auto max-w-3xl space-y-5">
+      {pucAgentFaqs.map((f) => (
+        <details key={f.q} className={`${glassCard} group p-5`}>
+          <summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-base font-semibold text-slate-900">
+            <h3 className="font-display text-lg font-semibold">{f.q}</h3>
+            <span className="text-brand-700 transition-transform group-open:rotate-45" aria-hidden>
+              +
+            </span>
+          </summary>
+          <p className={cn(bodyMuted, 'mt-2')}>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
 
       <RelatedSolutions className={sectionMuted} />
 

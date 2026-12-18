@@ -93,9 +93,91 @@ const testimonials = [
   },
 ]
 
+
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is PUC agent software and how does it help a PUC center?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PUC agent software helps center owners maintain vehicle records, check certificate expiry dates and manage customer details. It reduces paperwork and makes daily PUC center operations easier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I upload existing PUC customer records into RTO Sarthi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can upload existing PUC records using an Excel file. This makes it easier to shift your customer data into the software without entering every record manually."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the software send WhatsApp reminders for PUC certificate renewal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, RTO Sarthi can send automatic WhatsApp reminders to customers before their PUC certificates expire. This helps customers renew on time and reduces the need for manual follow-up calls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can RTO Sarthi read details directly from PUC certificate PDFs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can upload PUC certificate PDFs, and the software automatically extracts details such as vehicle registration numbers, owner information and expiry dates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is PUC agent software useful for agents who also handle insurance work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, RTO Sarthi is useful for agents who manage both PUC and insurance services. You can maintain customer records, track renewals and manage related work from one dashboard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I manage multiple customers and their PUC expiry dates in one place?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can store multiple customer and vehicle records in one place. The dashboard helps you track upcoming PUC expiries and manage renewal follow-ups."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to enter vehicle details manually after uploading an Excel file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, you can upload your existing records through the Excel template. This saves time compared to entering each customer's vehicle details separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use RTO Sarthi for other RTO-related services along with PUC management?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, apart from PUC records, RTO Sarthi supports RTO registrations, insurance policy management, customer balances and renewal tracking."
+      }
+    }
+  ]
+};
+
+
 export default function Home() {
   return (
     <>
+{/* ----schena-- */}
+     <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema)
+        }}
+      />
+
       <section className={heroSection}>
         <div
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_0%,rgba(250,86,8,0.18),transparent),radial-gradient(circle_at_90%_60%,rgba(17,76,171,0.25),transparent_40%)]"
@@ -104,7 +186,7 @@ export default function Home() {
         <div className={cn(container, 'relative z-10 grid items-center gap-8 lg:grid-cols-2 lg:gap-10')}>
           <div className="animate-in text-center lg:text-left">
             <h1 className="mb-4 text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl lg:text-[1.75rem]">
-              RTO Sarthi
+              RTO Sarthi &nbsp; 
               <span className="mt-2 block text-sm font-semibold leading-snug tracking-normal text-accent-300 sm:text-base lg:text-lg">
                 India&apos;s Best RTO Agent Software
               </span>

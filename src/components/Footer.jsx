@@ -40,7 +40,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/" className="hover:text-brand-800">
+                <Link to="/vehicle-information-api" className="hover:text-brand-800">
                   Dashboard
                 </Link>
               </li>
