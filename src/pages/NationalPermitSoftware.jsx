@@ -61,6 +61,7 @@ export default function NationalPermitSoftware() {
       related={[
         { to: '/vehicle-document-expiry-reminder-software', label: 'Vehicle expiry reminder software' },
         { to: '/rto-management-software', label: 'RTO management software' },
+        { to: '/national-permit-verification-api', label: 'National permit verification API' },
       ]}
       faq={{
         title: 'National permit renewal reminder software — FAQ',

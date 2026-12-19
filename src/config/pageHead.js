@@ -25,6 +25,7 @@ import { carMakeModelApiFaqs, CAR_MAKE_MODEL_API_PATH } from '../data/carMakeMod
 import { carOwnerDetailsApiFaqs, CAR_OWNER_DETAILS_API_PATH } from '../data/carOwnerDetailsApi'
 import { challanApiFaqs, CHALLAN_API_PATH } from '../data/challanApi'
 import { eChallanApiFaqs, E_CHALLAN_API_PATH } from '../data/eChallanApi'
+import { nationalPermitApiFaqs, NATIONAL_PERMIT_API_PATH } from '../data/nationalPermitApi'
 import { eChallanSoftwareFaqs, E_CHALLAN_SOFTWARE_PATH } from '../data/eChallanSoftware'
 import { rcFinancerApiFaqs, RC_FINANCER_API_PATH } from '../data/rcFinancerApi'
 import { carInformationApiFaqs, CAR_INFORMATION_API_PATH } from '../data/carInformationApi'
@@ -303,6 +304,21 @@ const PRODUCT_PAGES = {
       'Pending, paid and disposed status',
       'Officer and camera e-challans',
       'Scheduled checks for new e-challan alerts',
+      'Pricing from ₹1 per vehicle check, based on volume',
+    ],
+  },
+  [NATIONAL_PERMIT_API_PATH]: {
+    name: 'National Permit Verification API',
+    faqs: nationalPermitApiFaqs,
+    alternateName: ['National Permit Check API', 'Truck Permit Verification API', 'Vehicle Permit API'],
+    category: 'DeveloperApplication',
+    offer: { price: '1', description: 'Starting price per vehicle check' },
+    features: [
+      'National permit details by vehicle number as JSON',
+      'Permit number, permit type and category',
+      'Issuing RTO and home state',
+      'Part A permit validity and Part B national authorisation validity',
+      'Permit status and vehicle class',
       'Pricing from ₹1 per vehicle check, based on volume',
     ],
   },

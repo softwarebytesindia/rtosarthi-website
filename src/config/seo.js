@@ -184,6 +184,13 @@ export const PAGE_SEO = {
     path: '/e-challan-api',
     keywords: 'e-challan API, e challan API, echallan API, e-challan API India, e challan API India, e-challan status API, e-challan status check API, e-challan check by vehicle number API, e-challan details API, e-challan alert API, new challan alert API, camera challan API, online challan check API, e-challan API for fleet, e-challan API for car rental, e-challan API for apps, e-challan JSON API, e-challan API provider, e-challan API price, RTO Sarthi e-challan API',
   },
+  '/national-permit-verification-api': {
+    title: `National Permit Verification API from ₹1: Part A & B Check | RTO Sarthi`,
+    description:
+      'National permit verification API: check any truck’s permit number, type, issuing RTO, Part A & Part B validity and status by vehicle number as JSON. From ₹1 per check.',
+    path: '/national-permit-verification-api',
+    keywords: 'national permit verification API, national permit API, national permit check API, national permit check by vehicle number, national permit details API, national permit status API, truck permit verification API, vehicle permit API India, permit details by vehicle number API, permit validity API, Part A Part B permit check, national authorisation check API, Part B validity check, goods vehicle permit API, commercial vehicle permit API, permit API for logistics, permit API for freight marketplace, permit expiry alert API, national permit JSON API, national permit API price, RTO Sarthi national permit API',
+  },
   '/vehicle-rc-with-financer-details-api': {
     title: `Vehicle RC with Financer Details API - Hypothecation Check by Number from ₹1.5 | RTO Sarthi`,
     description:

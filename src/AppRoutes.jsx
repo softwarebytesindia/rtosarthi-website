@@ -37,6 +37,7 @@ import CarMakeModelApi from './pages/CarMakeModelApi'
 import CarOwnerDetailsApi from './pages/CarOwnerDetailsApi'
 import ChallanApiIndia from './pages/ChallanApiIndia'
 import EChallanApi from './pages/EChallanApi'
+import NationalPermitVerificationApi from './pages/NationalPermitVerificationApi'
 import EChallanCheckSoftware from './pages/EChallanCheckSoftware'
 import VehicleRcFinancerApi from './pages/VehicleRcFinancerApi'
 import RcDownloadPdf from './pages/RcDownloadPdf'
@@ -116,6 +117,7 @@ export default function AppRoutes() {
         <Route path="car-owner-details-api" element={<CarOwnerDetailsApi />} />
         <Route path="challan-api-india" element={<ChallanApiIndia />} />
         <Route path="e-challan-api" element={<EChallanApi />} />
+        <Route path="national-permit-verification-api" element={<NationalPermitVerificationApi />} />
         <Route path="e-challan-check-software" element={<EChallanCheckSoftware />} />
         <Route path="rc-download-pdf" element={<RcDownloadPdf />} />
         <Route path="rc-download-software" element={<RcDownloadSoftware />} />

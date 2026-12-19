@@ -62,6 +62,7 @@ const megaMenu = [
       { label: 'Vehicle RC to Mobile Number API', to: '/rc-to-mobile-number-api' },
       { label: 'Vehicle Verification API', to: '/vehicle-verification-api' },
       { label: 'Vehicle Fitness Details API', to: '/vehicle-fitness-details-api' },
+      { label: 'National Permit Verification API', to: '/national-permit-verification-api' },
       { label: 'Vehicle Insurance API', to: '/vehicle-insurance-api' },
       { label: 'Car Details API', to: '/car-details-api' },
     ],
