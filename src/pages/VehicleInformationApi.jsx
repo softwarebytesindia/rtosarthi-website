@@ -119,6 +119,7 @@ export default function VehicleInformationApi() {
       }}
       related={[
         { to: '/vehicle-information-software', label: 'Vehicle information software' },
+        { to: '/vehicle-rc-verification-api', label: 'RC verification API' },
         { to: '/rc-verification-software', label: 'RC verification software' },
         { to: '/rc-download-software', label: 'RC download software' },
         { to: '/vahan-api', label: 'Vahan API for vehicle details' },

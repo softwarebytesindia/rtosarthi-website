@@ -160,6 +160,7 @@ export default function VehicleDetailsApiIndia() {
         { to: '/vehicle-information-api', label: 'Vehicle information API' },
         { to: '/vehicle-lookup-api', label: 'Vehicle lookup API' },
         { to: '/vehicle-make-and-model-api', label: 'Vehicle make and model API' },
+        { to: '/vehicle-rc-verification-api', label: 'RC verification API' },
         { to: '/rc-verification-software', label: 'RC verification software' },
       ]}
       faq={{

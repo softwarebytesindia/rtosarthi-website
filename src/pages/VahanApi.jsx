@@ -159,6 +159,7 @@ export default function VahanApi() {
         { to: '/parivahan-api', label: 'Parivahan API' },
         { to: '/vehicle-lookup-api', label: 'Vehicle lookup API' },
         { to: '/vehicle-insurance-api', label: 'Vehicle insurance API' },
+        { to: '/vehicle-rc-verification-api', label: 'RC verification API' },
         { to: '/rc-verification-software', label: 'RC verification software' },
         { to: '/vehicle-information-software', label: 'Vehicle information software' },
       ]}

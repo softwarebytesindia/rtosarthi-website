@@ -356,7 +356,7 @@ const PRODUCT_PAGES = {
   [RC_VERIFICATION_API_PATH]: {
     name: 'Vehicle RC Verification API',
     faqs: rcVerificationApiFaqs,
-    alternateName: ['RC Verification API', 'RC Check API'],
+    alternateName: ['RC Verification API', 'RC Verification API India', 'RC Check API'],
     category: 'DeveloperApplication',
     offer: { price: '1.5', description: 'Starting price per successful RC verification' },
     features: [

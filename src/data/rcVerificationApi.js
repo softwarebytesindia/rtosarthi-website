@@ -4,11 +4,11 @@ export const RC_VERIFICATION_API_PATH = '/vehicle-rc-verification-api'
 
 export const rcVerificationApiFaqs = [
   {
-    q: 'What is a vehicle RC verification API?',
-    a: `A vehicle RC verification API lets your software check a vehicle's registration certificate (RC) from its vehicle number. The RTO Sarthi RC verification API returns the RC details as JSON: registration status, owner name, maker and model, chassis and engine number, registration date and validity, financer, insurance, PUC, fitness, blacklist and NOC, from ${LOOKUP_PRICE} per successful verification.`,
+    q: 'What is an RC verification API?',
+    a: `An RC verification API lets your software check a vehicle's registration certificate (RC) from its vehicle number. The RTO Sarthi RC verification API returns the RC details as JSON: registration status, owner name, maker and model, chassis and engine number, registration date and validity, financer, insurance, PUC, fitness, blacklist and NOC, from ${LOOKUP_PRICE} per successful verification.`,
   },
   {
-    q: 'How do I verify an RC in my software?',
+    q: 'How do I integrate the RC verification API?',
     a: 'Get a private API key from RTO Sarthi, connect it to your website, app or CRM with our integration guide, and send the vehicle number. The RC details come back in seconds, so your software can compare them with what the customer submitted.',
   },
   {
@@ -22,6 +22,18 @@ export const rcVerificationApiFaqs = [
   {
     q: 'Does the API show if a vehicle is blacklisted, financed or has an NOC?',
     a: 'Yes. Registration status, financer (hypothecation), blacklist status and NOC details are returned wherever they are available on the vehicle record.',
+  },
+  {
+    q: 'Can the API detect a fake RC?',
+    a: 'It helps you find one. The API returns the details on the registration record, and your software compares them with the RC copy. A different owner, chassis or engine number is a reason to check further. It can also be a typing mistake or an old RC copy, so review it before you reject the customer.',
+  },
+  {
+    q: 'What do I need to send to the RC verification API?',
+    a: 'Only the vehicle number, such as MH12QW4521. You do not need to upload the RC copy. Your software compares the details returned by the API with the RC your customer gave you.',
+  },
+  {
+    q: 'Which programming languages work with the RC verification API?',
+    a: 'Any language that can send a web request and read JSON, such as JavaScript (Node.js), PHP, Python, Java, C# or Go. Call the API from your server and never put the API key in a mobile app or web page.',
   },
   {
     q: 'Can I verify RCs in bulk?',
