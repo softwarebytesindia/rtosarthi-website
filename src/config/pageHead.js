@@ -6,6 +6,7 @@ import { parivahanApiFaqs, PARIVAHAN_API_PATH } from '../data/parivahanApi'
 import { lookupApiFaqs, LOOKUP_API_PATH } from '../data/lookupApi'
 import { insuranceApiFaqs, INSURANCE_API_PATH } from '../data/insuranceApi'
 import { rcVerificationApiFaqs, RC_VERIFICATION_API_PATH } from '../data/rcVerificationApi'
+import { rcPdfDownloadApiFaqs, RC_PDF_DOWNLOAD_API_PATH } from '../data/rcPdfDownloadApi'
 import { dlVerificationApiFaqs, DL_VERIFICATION_API_PATH } from '../data/dlVerificationApi'
 import { rcToMobileApiFaqs, RC_TO_MOBILE_API_PATH } from '../data/rcToMobileApi'
 import { vehicleVerificationApiFaqs, VEHICLE_VERIFICATION_API_PATH } from '../data/vehicleVerificationApi'
@@ -351,6 +352,20 @@ const PRODUCT_PAGES = {
       'Registration, insurance, PUC, fitness and tax validity',
       'All vehicle types from all states of India, including BH series',
       'Pay only for successful searches',
+    ],
+  },
+  [RC_PDF_DOWNLOAD_API_PATH]: {
+    name: 'RC PDF Download API',
+    faqs: rcPdfDownloadApiFaqs,
+    alternateName: ['RC PDF API', 'RC Download API', 'Vehicle RC PDF API'],
+    category: 'DeveloperApplication',
+    offer: null,
+    features: [
+      'RC PDF by vehicle number through a simple API',
+      'Smart card style RC, front and back',
+      'Download link that works for 24 hours',
+      'File name and expiry time in the JSON response',
+      'Vehicles from all states of India',
     ],
   },
   [RC_VERIFICATION_API_PATH]: {

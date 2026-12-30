@@ -11,7 +11,7 @@ const edge =
   'pointer-events-none absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-transparent via-accent-500 to-transparent'
 
 /* ---------- Breadcrumb helpers ---------- */
-const ACRONYMS = ['rto', 'puc', 'rc', 'api', 'crm', 'faq', 'ui', 'ai']
+const ACRONYMS = ['rto', 'puc', 'rc', 'pdf', 'api', 'crm', 'faq', 'ui', 'ai']
 
 const slugToLabel = (slug) =>
   decodeURIComponent(slug)

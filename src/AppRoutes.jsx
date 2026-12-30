@@ -41,6 +41,7 @@ import NationalPermitVerificationApi from './pages/NationalPermitVerificationApi
 import EChallanCheckSoftware from './pages/EChallanCheckSoftware'
 import VehicleRcFinancerApi from './pages/VehicleRcFinancerApi'
 import RcDownloadPdf from './pages/RcDownloadPdf'
+import RcPdfDownloadApi from './pages/RcPdfDownloadApi'
 import RcDownloadSoftware from './pages/RcDownloadSoftware'
 import DrivingLicenceDownloadSoftware from './pages/DrivingLicenceDownloadSoftware'
 import RtoAgentSoftwareFreeDownload from './pages/RtoAgentSoftwareFreeDownload'
@@ -120,6 +121,7 @@ export default function AppRoutes() {
         <Route path="national-permit-verification-api" element={<NationalPermitVerificationApi />} />
         <Route path="e-challan-check-software" element={<EChallanCheckSoftware />} />
         <Route path="rc-download-pdf" element={<RcDownloadPdf />} />
+        <Route path="rc-pdf-download-api" element={<RcPdfDownloadApi />} />
         <Route path="rc-download-software" element={<RcDownloadSoftware />} />
         <Route path="driving-licence-download-software" element={<DrivingLicenceDownloadSoftware />} />
         <Route path="rto-agent-software-free-download" element={<RtoAgentSoftwareFreeDownload />} />

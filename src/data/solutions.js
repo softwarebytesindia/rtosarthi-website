@@ -59,6 +59,7 @@ export const SOLUTION_GROUPS = [
       { to: '/vehicle-verification-api', label: 'Vehicle Verification API', desc: 'Verify any vehicle before onboarding: registration status, validity dates, financer, blacklist & NOC' },
       { to: '/vehicle-rc-with-financer-details-api', label: 'Vehicle RC with Financer Details API', desc: 'Financer (hypothecation) on the RC with owner, model, chassis, blacklist and NOC status, by vehicle number' },
       { to: '/vehicle-rc-verification-api', label: 'Vehicle RC Verification API', desc: 'Verify RC by vehicle number: owner, chassis, engine, status, financer, blacklist & NOC as JSON' },
+      { to: '/rc-pdf-download-api', label: 'RC PDF Download API', desc: 'Send a vehicle number and get a link to its smart card style RC PDF, for your website, app or CRM' },
       { to: '/challan-api-india', label: 'Challan API India', desc: 'Pending challan count and amount, with each challan’s number, date, fine, offence, place and status, by vehicle number, from ₹1' },
       { to: '/e-challan-api', label: 'E-Challan API', desc: 'E-challan status of any vehicle number with date, time, fine, offence and place, for new challan alerts, from ₹1' },
       { to: '/national-permit-verification-api', label: 'National Permit Verification API', desc: 'Permit number, type, issuing RTO and Part A & Part B validity of any truck by vehicle number, from ₹1' },

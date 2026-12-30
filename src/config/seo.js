@@ -212,6 +212,13 @@ export const PAGE_SEO = {
     path: '/vehicle-rc-verification-api',
     keywords: 'vehicle RC verification API, RC verification API, RC verification API India, vehicle RC verification, RC check API, verify RC by vehicle number API, RC details verification API, RC owner verification API, chassis number verification API, engine number verification API, RC status check API, RC verification API for loan, RC verification API for insurance, RC verification API for used cars, bulk RC verification API, RC verification API price, RC verification API provider, RTO Sarthi RC verification API',
   },
+  '/rc-pdf-download-api': {
+    title: `RC PDF Download API - Vehicle RC PDF by Number | RTO Sarthi`,
+    description:
+      'RC PDF download API: send a vehicle number and get a link to its smart card style RC PDF. Add RC download to your website, app or CRM. Get your API key.',
+    path: '/rc-pdf-download-api',
+    keywords: 'RC PDF download API, RC PDF API, RC download API, vehicle RC PDF API, vehicle RC download API, RC PDF by vehicle number API, RC download API India, RC card PDF API, smart card RC PDF API, RC copy download API, car RC download API, bike RC download API, bulk RC PDF download API, RC PDF API for insurance, RC PDF API for loan, RC PDF download API price, RC PDF API provider, RTO Sarthi RC PDF download API',
+  },
   '/rc-to-mobile-number-api': {
     title: `Vehicle RC to Mobile Number API India | RTO Sarthi`,
     description:

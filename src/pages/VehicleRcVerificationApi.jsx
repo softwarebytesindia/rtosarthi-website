@@ -211,6 +211,7 @@ export default function VehicleRcVerificationApi() {
         ],
       }}
       related={[
+        { to: '/rc-pdf-download-api', label: 'RC PDF download API' },
         { to: '/chassis-number-to-vehicle-api', label: 'Chassis number to vehicle API' },
         { to: '/rc-to-chassis-number-api', label: 'RC to chassis number API' },
         { to: '/vehicle-verification-api', label: 'Vehicle verification API' },
