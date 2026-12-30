@@ -42,6 +42,7 @@ import EChallanCheckSoftware from './pages/EChallanCheckSoftware'
 import VehicleRcFinancerApi from './pages/VehicleRcFinancerApi'
 import RcDownloadPdf from './pages/RcDownloadPdf'
 import RcPdfDownloadApi from './pages/RcPdfDownloadApi'
+import RcPdfDownloadPortal from './pages/RcPdfDownloadPortal'
 import RcDownloadSoftware from './pages/RcDownloadSoftware'
 import DrivingLicenceDownloadSoftware from './pages/DrivingLicenceDownloadSoftware'
 import RtoAgentSoftwareFreeDownload from './pages/RtoAgentSoftwareFreeDownload'
@@ -122,6 +123,7 @@ export default function AppRoutes() {
         <Route path="e-challan-check-software" element={<EChallanCheckSoftware />} />
         <Route path="rc-download-pdf" element={<RcDownloadPdf />} />
         <Route path="rc-pdf-download-api" element={<RcPdfDownloadApi />} />
+        <Route path="rc-pdf-download-portal" element={<RcPdfDownloadPortal />} />
         <Route path="rc-download-software" element={<RcDownloadSoftware />} />
         <Route path="driving-licence-download-software" element={<DrivingLicenceDownloadSoftware />} />
         <Route path="rto-agent-software-free-download" element={<RtoAgentSoftwareFreeDownload />} />

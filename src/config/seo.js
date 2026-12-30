@@ -324,6 +324,13 @@ export const PAGE_SEO = {
     path: '/rc-download-pdf',
     keywords: 'rc download pdf, RC PDF download, vehicle RC download PDF, RC download PDF by vehicle number, RC PDF by vehicle number, car RC download PDF, bike RC download PDF, RC book download PDF, RC card PDF download, RC copy PDF, smart card RC PDF, vehicle particulars PDF download, online RC PDF download, RTO Sarthi RC PDF',
   },
+  '/rc-pdf-download-portal': {
+    title: `RC PDF Download Portal - Bulk Search at ₹1.5 | RTO Sarthi`,
+    description:
+      'Private RC PDF download portal for RTO agents, dealers and insurers: log in, search one vehicle or an Excel list and download RC PDFs at ₹1.5 per vehicle.',
+    path: '/rc-pdf-download-portal',
+    keywords: 'RC PDF download portal, RC download portal, RC PDF portal, vehicle RC download portal, online RC PDF download portal, RC download portal for agents, RC portal login, bulk RC download portal, RC download website, RC PDF download website, RC portal for insurance agents, RC portal for dealers, private RC download portal, RTO Sarthi RC portal',
+  },
   '/rc-download-software': {
     title: `RC Download Software for RTO Agents - Download RC at ₹1.5 | RTO Sarthi`,
     description:

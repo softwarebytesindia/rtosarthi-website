@@ -93,6 +93,7 @@ export default function RcDownloadPdf() {
       related={[
         { to: '/rc-download-software', label: 'RC download software' },
         { to: '/rc-pdf-download-api', label: 'RC PDF download API' },
+        { to: '/rc-pdf-download-portal', label: 'RC PDF download portal' },
         { to: '/rc-verification-software', label: 'RC verification software' },
         { to: '/vehicle-details-software', label: 'Vehicle details software' },
         { to: '/driving-licence-download-software', label: 'Driving licence download software' },

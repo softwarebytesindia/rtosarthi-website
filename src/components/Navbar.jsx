@@ -29,6 +29,7 @@ const megaMenu = [
       { label: 'Vehicle RC to Mobile Number Software', to: '/vehicle-rc-to-mobile-number-software' },
       { label: 'RC Download Software', to: '/rc-download-software' },
       { label: 'RC Download PDF', to: '/rc-download-pdf' },
+      { label: 'RC PDF Download Portal', to: '/rc-pdf-download-portal' },
       { label: 'Driving Licence Download Software', to: '/driving-licence-download-software' },
       { label: 'RC Verification Software', to: '/rc-verification-software' },
       { label: 'E-Challan Check Software', to: '/e-challan-check-software' },

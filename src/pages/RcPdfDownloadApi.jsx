@@ -194,6 +194,7 @@ export default function RcPdfDownloadApi() {
         { to: '/rc-to-mobile-number-api', label: 'RC to mobile number API' },
         { to: '/chassis-number-to-vehicle-api', label: 'Chassis number to vehicle API' },
         { to: '/rc-download-pdf', label: 'RC download PDF' },
+        { to: '/rc-pdf-download-portal', label: 'RC PDF download portal' },
         { to: '/rc-download-software', label: 'RC download software' },
       ]}
       faq={{

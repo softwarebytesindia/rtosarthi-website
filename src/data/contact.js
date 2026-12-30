@@ -66,6 +66,7 @@ export const WHATSAPP_PAGE_MESSAGES = {
   '/e-challan-check-software': apiMsg('E-Challan Check Software'),
   '/driving-licence-verification-software': apiMsg('Driving Licence Verification Software'),
   '/rc-download-pdf': apiMsg('RC Download PDF'),
+  '/rc-pdf-download-portal': apiMsg('RC PDF Download Portal'),
   '/rc-download-software': apiMsg('RC Download Software'),
   '/driving-licence-download-software': apiMsg('Driving Licence Download Software'),
   '/puc-agent-software': apiMsg('PUC Agent Software'),

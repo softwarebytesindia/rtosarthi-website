@@ -7,6 +7,7 @@ import { lookupApiFaqs, LOOKUP_API_PATH } from '../data/lookupApi'
 import { insuranceApiFaqs, INSURANCE_API_PATH } from '../data/insuranceApi'
 import { rcVerificationApiFaqs, RC_VERIFICATION_API_PATH } from '../data/rcVerificationApi'
 import { rcPdfDownloadApiFaqs, RC_PDF_DOWNLOAD_API_PATH } from '../data/rcPdfDownloadApi'
+import { rcPdfPortalFaqs, RC_PDF_PORTAL_PATH } from '../data/rcPdfPortal'
 import { dlVerificationApiFaqs, DL_VERIFICATION_API_PATH } from '../data/dlVerificationApi'
 import { rcToMobileApiFaqs, RC_TO_MOBILE_API_PATH } from '../data/rcToMobileApi'
 import { vehicleVerificationApiFaqs, VEHICLE_VERIFICATION_API_PATH } from '../data/vehicleVerificationApi'
@@ -544,6 +545,19 @@ const PRODUCT_PAGES = {
       'Vehicle Particulars PDF from the same search',
       'Free re-download from search history',
       'Print or share on WhatsApp and email',
+    ],
+  },
+  [RC_PDF_PORTAL_PATH]: {
+    name: 'RC PDF Download Portal',
+    faqs: rcPdfPortalFaqs,
+    alternateName: ['RC Download Portal', 'RC PDF Portal'],
+    offer: { price: '1.5', description: 'Price per vehicle search' },
+    features: [
+      'Online login from any browser',
+      'RC PDF and Vehicle Particulars PDF by vehicle number',
+      'Bulk search from an Excel, CSV or text file',
+      'Search history with free re-download',
+      'Auto retry when the RTO server is down',
     ],
   },
   [RC_DOWNLOAD_PATH]: { name: 'RC Download Software', faqs: rcDownloadFaqs },
