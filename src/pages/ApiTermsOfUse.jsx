@@ -1,12 +1,4 @@
-import { useEffect } from 'react'
 import { container, section, glassCard, bodyMuted, cn } from '../lib/styles'
-
-const SEO = {
-  title: 'API Terms of Use | RTO Sarthi Vehicle APIs',
-  description:
-    "Rules for using RTO Sarthi's vehicle information APIs: access keys, permitted use, rate limits, per-search billing, data use and suspension. Read more!",
-  canonical: '/api-terms-of-use',
-}
 
 const LAST_UPDATED = '20 November 2026'
 
@@ -199,26 +191,6 @@ const sections = [
   },
 ]
 
-function setMeta(name, content, attr = 'name') {
-  let el = document.head.querySelector(`meta[${attr}="${name}"]`)
-  if (!el) {
-    el = document.createElement('meta')
-    el.setAttribute(attr, name)
-    document.head.appendChild(el)
-  }
-  el.setAttribute('content', content)
-}
-
-function setCanonical(href) {
-  let el = document.head.querySelector('link[rel="canonical"]')
-  if (!el) {
-    el = document.createElement('link')
-    el.setAttribute('rel', 'canonical')
-    document.head.appendChild(el)
-  }
-  el.setAttribute('href', href)
-}
-
 const linkClass = 'text-blue-600 underline underline-offset-2 hover:text-blue-800'
 
 /* [anchor text](key or url) -> link, **text** -> bold */
@@ -273,14 +245,6 @@ function Block({ block }) {
 }
 
 export default function ApiTermsOfUse() {
-  useEffect(() => {
-    document.title = SEO.title
-    setMeta('description', SEO.description)
-    setMeta('og:title', SEO.title, 'property')
-    setMeta('og:description', SEO.description, 'property')
-    setCanonical(`${window.location.origin}${SEO.canonical}`)
-  }, [])
-
   return (
     <>
       <section className="bg-gradient-to-br from-brand-900 via-brand-800 to-brand-950 py-10 text-white sm:py-14">

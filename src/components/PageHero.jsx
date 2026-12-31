@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { container, pageHero, h1Page, cn } from '../lib/styles'
 
-const SITE = 'https://www.rtosarthi.com'
+const SITE = 'https://rtosarthi.com'
 
 const glow =
   'pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_85%_at_50%_0%,rgba(147,197,253,0.32),transparent_70%),radial-gradient(ellipse_35%_60%_at_100%_100%,rgba(56,189,248,0.18),transparent_70%),radial-gradient(ellipse_35%_60%_at_0%_100%,rgba(30,64,175,0.55),transparent_70%)]'

@@ -485,6 +485,36 @@ export const PAGE_SEO = {
     path: '/document-expiry-reminder-software',
     keywords: 'document expiry reminder software, document expiry reminder, document expiry tracking software, document renewal reminder software, expiry date reminder software, expiry reminder app, licence expiry reminder software, certificate expiry reminder, insurance policy expiry reminder, agreement expiry reminder, WhatsApp expiry reminder software, document expiry alert software, document management with expiry reminder, expiry reminder software India, RTO Sarthi',
   },
+  '/terms-and-conditions': {
+    title: 'Terms & Conditions | RTO Sarthi',
+    description:
+      'Terms for using RTO Sarthi software, apps, WhatsApp alerts and vehicle search: accounts, payments, acceptable use, liability and governing law.',
+    path: '/terms-and-conditions',
+  },
+  '/privacy-policy': {
+    title: 'Privacy Policy | RTO Sarthi',
+    description:
+      'Read how RTO Sarthi collects, uses, stores and protects personal data, vehicle records and documents across its RTO software, apps and vehicle APIs.',
+    path: '/privacy-policy',
+  },
+  '/refund-cancellation-policy': {
+    title: 'Refund & Cancellation Policy | RTO Sarthi',
+    description:
+      "Understand RTO Sarthi's refund, cancellation and free trial rules for subscriptions, vehicle search credits and API usage. Read More Now!",
+    path: '/refund-cancellation-policy',
+  },
+  '/disclaimer': {
+    title: 'Disclaimer | RTO Sarthi',
+    description:
+      'RTO Sarthi is a private software product, not a government service. Read our disclaimer on vehicle data accuracy, sources, and liability. Read More!',
+    path: '/disclaimer',
+  },
+  '/api-terms-of-use': {
+    title: 'API Terms of Use | RTO Sarthi Vehicle APIs',
+    description:
+      "Rules for using RTO Sarthi's vehicle information APIs: access keys, permitted use, rate limits, per-search billing, data use and suspension. Read more!",
+    path: '/api-terms-of-use',
+  },
   '/sitemap': {
     title: `Sitemap | RTO Sarthi - ${TAGLINE}`,
     description: 'Sitemap of RTO Sarthi website — Home, Features, RTO Management Software, Vehicle Information Software, RC Download Software, RTO Agent Software Free Download, Vehicle Document Expiry Reminder Software, RC Verification Software, National Permit Renewal Reminder Software, Driving Licence Software, Learning Licence Software, Driving Licence Management System, Driving School Software, Driving School Management Software, Driving School Management System, Best Driving School Software India, Driving School CRM, RTO Agent CRM Software, Document Expiry Reminder Software, PUC Agent Software, About, and Contact pages.',
